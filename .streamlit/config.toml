@@ -1,9 +1,10 @@
 # Editorial research-journal theme: warm ivory paper, near-black ink, one terracotta accent,
-# serif headings over a clean sans-serif body. Condition colours in app.py stay colourblind-safe.
+# IBM Plex Sans for headings and body text, IBM Plex Mono for code, NCT IDs and headline numbers.
+# Condition colours in app.py stay colourblind-safe.
 
 [theme]
 font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
-headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
 codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
 baseFontSize = 15
 headingFontSizes = ["2.6rem", "1.75rem", "1.35rem", "1.1rem", "1rem", "0.9rem"]
@@ -17,7 +18,7 @@ linkUnderline = false
 
 [theme.light]
 font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
-headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
 codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
 headingFontSizes = ["2.6rem", "1.75rem", "1.35rem", "1.1rem", "1rem", "0.9rem"]
 headingFontWeights = [500, 500, 500, 600, 600, 600]
@@ -50,7 +51,7 @@ borderColor = "#D9D1C3"
 [theme.dark]
 # Fonts repeated here: the dark variant does not inherit them from [theme]
 font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
-headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
 codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
 headingFontSizes = ["2.6rem", "1.75rem", "1.35rem", "1.1rem", "1rem", "0.9rem"]
 headingFontWeights = [500, 500, 500, 600, 600, 600]
