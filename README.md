@@ -68,7 +68,7 @@ OCD and PTSD are separate groups because DSM-5 moved them out of the anxiety dis
 
 ## Data
 - **Source:** ClinicalTrials.gov API (version 2), U.S. National Library of Medicine
-- **Licence:** the code is MIT (see `LICENSE`). Each data source keeps its own licence and terms: ClinicalTrials.gov (U.S. National Library of Medicine) and the Health Canada Clinical Trials Database.
+- Licence: the code is MIT (see `LICENSE`). Each data source keeps its own licence and terms: ClinicalTrials.gov (U.S. National Library of Medicine) and the Health Canada Clinical Trials Database.
 - **Downloaded:** 1 October 2026
 - **Search:** `query.cond` = depression OR anxiety OR PTSD OR "bipolar disorder" OR schizophrenia OR psychosis OR "substance use disorder" OR "obsessive-compulsive disorder" OR "eating disorder" OR "anorexia nervosa" OR "bulimia nervosa" OR "binge eating disorder"; study type = interventional; start date 2010-01-01 to 2025-12-31.
 - **Result:** 18,357 studies, downloaded 1 October 2026. The number of records downloaded matched the API's reported total.
