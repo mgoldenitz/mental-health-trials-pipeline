@@ -19,8 +19,8 @@ DATA = ROOT / "data" / "powerbi"
 BASELINE = ROOT / "data" / "baseline" / "counts_2026-10-01.csv"
 RESULTS = ROOT / "results" / "10_results_reporting.csv"
 # Transparent-background mark; the dark variant has the navy lifted so it reads on charcoal
-LOGO = ROOT / "images" / "branding" / "evidence-constellation-mark-transparent.png"
-LOGO_DARK = ROOT / "images" / "branding" / "evidence-constellation-mark-transparent-dark.png"
+LOGO = ROOT / "docs" / "images" / "branding" / "evidence-constellation-mark-transparent.png"
+LOGO_DARK = ROOT / "docs" / "images" / "branding" / "evidence-constellation-mark-transparent-dark.png"
 CTGOV = "https://clinicaltrials.gov/study/"
 REPO = "https://github.com/mgoldenitz/mental-health-trials-pipeline"
 
