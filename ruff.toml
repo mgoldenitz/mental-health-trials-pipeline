@@ -1,0 +1,9 @@
+# Lint rules for CI. Pyflakes errors and basic syntax checks only; style rules are not enforced.
+target-version = "py312"
+line-length = 120
+
+[lint]
+select = ["E9", "F"]
+
+# Local folders that are not part of the repository
+extend-exclude = [".venv", ".aws-sam", ".archify", "graphify-out", "open-house-video"]

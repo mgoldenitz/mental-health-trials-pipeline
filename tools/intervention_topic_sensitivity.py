@@ -20,7 +20,6 @@ Run from the project folder:  python tools/intervention_topic_sensitivity.py
 Writes results/ml/H_intervention_topic_sensitivity.csv and H_intervention_topic_stability.csv.
 """
 
-import re
 import sys
 from pathlib import Path
 
