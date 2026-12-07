@@ -18,3 +18,19 @@ open-house-video/
 qr_*_labeled.png
 docs/images/branding/linkedin-profile-cover.png
 thumbnails/
+# Caches and tool folders
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.codex/
+graphify-out/
+
+# Databases and large downloads
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated media
+*.mp4
+*.webm
+*.mov
