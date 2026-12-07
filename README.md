@@ -101,7 +101,7 @@ The download is one snapshot, taken on 1 October 2026. The registry changes dail
 
 The condition groups come from keyword rules. A text classifier agreed with the rules on 98.5% of 7,531 distinct condition names. The 19,691 ungrouped condition rows are not analysed.
 
-2,107 of the 14,724 analysed trials (14%) have Unknown status. Academic sponsors hold 1,889 of them, and industry holds 89 (`results/09_stop_rates_unknown_status.csv`). The published stop rates leave these trials out. Unknown status is more common for trials without a US site (23% against 5%) [NEED SPECIFIC: no file in `results/` holds this split].
+2,107 of the 14,724 analysed trials (14%) have Unknown status. Academic sponsors hold 1,889 of them, and industry holds 89 (`results/09_stop_rates_unknown_status.csv`). The published stop rates leave these trials out.
 
 Trials that started in 2025 may still be registered and updated, so their counts may be low. The window check that ends in 2024 keeps every conclusion (`sql/08_sensitivity_end_2024.sql`).
 

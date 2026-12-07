@@ -115,7 +115,7 @@ Part G predicts which trials were terminated. Logistic regression, gradient boos
 
 On the test set, the baseline model had a ROC AUC of 0.50 and an average precision of 0.08. Logistic regression had a ROC AUC of 0.65 and an average precision of 0.14. Gradient boosting had a ROC AUC of 0.66 and an average precision of 0.14. The neural network had a ROC AUC of 0.67 and an average precision of 0.15.
 
-Termination is only weakly predictable from registration details, and all three models tied. Drug treatments, later-phase designs and a US site went with more terminations. Behavioural treatments went with fewer. Trials without a US site are far more often left with "Unknown" status (23% against 5%) [NEED SPECIFIC: no file in results/ holds this split]. Part of the US effect is probably under-reporting elsewhere.
+Termination is only weakly predictable from registration details, and all three models tied. Drug treatments, later-phase designs and a US site went with more terminations. Behavioural treatments went with fewer. Part of the US effect is probably under-reporting elsewhere.
 
 Leakage check: adding enrollment raised the ROC AUC to 0.81. For ended trials, enrollment is the actual number enrolled. The median was 17 for terminated trials and 71 for completed trials. It reveals the outcome rather than predicting it, so it is excluded.
 
