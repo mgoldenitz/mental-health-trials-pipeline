@@ -6,7 +6,7 @@
 
 How is mental health treatment research changing? An analysis of interventional clinical trials registered on ClinicalTrials.gov, 2010–2025.
 
-![Overview page of the Power BI dashboard](images/overview.png)
+![Overview page of the Power BI dashboard](docs/images/overview.png)
 
 ## Key findings
 
@@ -35,14 +35,14 @@ A five-page Power BI report built on the cleaned tables. A condition filter on e
 | **Canada** | Top 10 countries, Canada's share by condition, and Canadian trials per year |
 | **Methods & caveats** | Data source, grouping rules, validation and limitations |
 
-- `Goldenitz_Mental_Health_Trials_Dashboard.pbix`: the Power BI file (open with Power BI Desktop)
-- `Goldenitz_Mental_Health_Trials_Dashboard.pdf`: a static copy of all five pages
-- `Goldenitz_Mental_Health_Trials_Live.pbix`: the same pages connected to the PostgreSQL database on AWS (see Weekly refresh on AWS below), so Home > Refresh in Power BI Desktop brings in the newest weekly snapshot. A report-level filter keeps trials that started 2010–2025, and the Health Canada tables (`hc_trials`, `hc_conditions`, `hc_drugs`, `hc_snapshot_counts`) are in its model. Text boxes that quote numbers describe the 1 October 2026 download.
+- `dashboard/Goldenitz_Mental_Health_Trials_Dashboard.pbix`: the Power BI file (open with Power BI Desktop)
+- `dashboard/Goldenitz_Mental_Health_Trials_Dashboard.pdf`: a static copy of all five pages
+- `dashboard/Goldenitz_Mental_Health_Trials_Live.pbix`: the same pages connected to the PostgreSQL database on AWS (see Weekly refresh on AWS below), so Home > Refresh in Power BI Desktop brings in the newest weekly snapshot. A report-level filter keeps trials that started 2010–2025, and the Health Canada tables (`hc_trials`, `hc_conditions`, `hc_drugs`, `hc_snapshot_counts`) are in its model. Text boxes that quote numbers describe the 1 October 2026 download.
 - `data/powerbi/`: the four tables the dashboard reads, exported by the notebook (step C5)
 
-![Treatments page](images/treatments.png)
-![Sponsors & outcomes page](images/sponsors-outcomes.png)
-![Canada page](images/canada.png)
+![Treatments page](docs/images/treatments.png)
+![Sponsors & outcomes page](docs/images/sponsors-outcomes.png)
+![Canada page](docs/images/canada.png)
 
 ## Questions
 1. How has the number of mental health trials changed since 2010, by condition?
@@ -107,7 +107,7 @@ Each trial lists one or more conditions as free text. I assigned each listed con
 - Substance use: narrowed "alcohol" to use-disorder terms, so "Alcohol Aftereffects" no longer matches
 - Eating disorders: added "disordered eating", ARFID written out in full ("avoidant restrictive food intake disorder") and "feeding disorder of infancy", found during validation
 
-**Fixes found by a text classifier** (`02_machine_learning.ipynb`, part F; 286 condition rows changed group):
+**Fixes found by a text classifier** (`notebooks/02_machine_learning.ipynb`, part F; 286 condition rows changed group):
 
 - Bipolar disorder: now checked before Depression. Before this, "Bipolar Depression" (118 trials) and similar names were counted as Depression, leaving 139 trials outside the Bipolar group. Also matches "Bi-Polar".
 - PTSD: matches MeSH-style word order ("Stress Disorders, Traumatic", "Stress Disorder, Acute") and "Post - Traumatic" with spaces
@@ -179,7 +179,7 @@ US law requires results within one year of primary completion only for "applicab
 
 ## Machine learning
 
-`02_machine_learning.ipynb` applies scikit-learn to the clean tables. All three parts are exploratory.
+`notebooks/02_machine_learning.ipynb` applies scikit-learn to the clean tables. All three parts are exploratory.
 
 **F. Checking the grouping rules.** A text classifier (TF-IDF word and character n-grams with logistic regression, 5-fold cross-validation) learned the rule-based groups from condition names alone and agreed on 98.5% of 7,531 distinct names. Its 116 disagreements were deliberate exclusions (e.g. dental anxiety), model errors (e.g. "MDD", "healthy eating") and genuine rule gaps, which were fixed in the pipeline (see Condition grouping above). The most consequential, a rule-order problem affecting 139 bipolar trials, surfaced from a single low-frequency disagreement.
 
@@ -196,11 +196,11 @@ US law requires results within one year of primary completion only for "applicab
 - Drug treatments, later-phase designs and a US site went with more terminations; behavioural treatments with fewer. Trials without a US site are far more often left with "Unknown" status (23% vs 5%), so part of the US effect is probably under-reporting elsewhere.
 - **Leakage check:** Adding enrollment raised the ROC AUC to 0.81, because for ended trials it is the actual number enrolled (median 17 terminated vs 71 completed). It reveals the outcome rather than predicting it, so it is excluded.
 
-![Stopped-early models](images/ml/stopped_early.png)
+![Stopped-early models](docs/images/ml/stopped_early.png)
 
 **H. Topics in trial titles.** Non-negative matrix factorisation (NMF) on title text, with condition names removed, found 16 treatment topics. Virtual reality grew fastest (0.5% of trials in 2010–12 to 5.2% in 2023–25), followed by pain and procedure-related studies (2.3% to 4.9%) and guided self-help, online and mobile approaches (3.0% to 5.0%). Drug-development wording (tolerability, pharmacokinetics, adjunctive) fell from 9.6% to 4.1%. There aren’t enough trials on Psychedelic to form their own topic, so the keyword flag remains the better way to track them.
 
-![Title topics](images/ml/title_topics.png)
+![Title topics](docs/images/ml/title_topics.png)
 
 The same method on intervention names (notebook part H4) also shows virtual reality rising, from 0.2% to 4.4% of trials. A sensitivity check (`tools/intervention_topic_sensitivity.py`, written up in [docs/intervention-topic-checks.md](docs/intervention-topic-checks.md)) refit that model with other topic counts, seeds, thresholds and preprocessing and compared it with keyword counts. The rise in virtual reality, music and sham-controlled stimulation trials held in every run. The app, internet CBT and mindfulness topics did not hold, so their sizes are not reported.
 
@@ -232,25 +232,25 @@ Diagrams of the project, made with [Archify](https://github.com/tt-a1i/archify).
 
 Data flow from the download to the PostgreSQL load, with the Health Canada branch.
 
-[![One pipeline run](images/diagrams/pipeline-run-dataflow.svg)](https://mgoldenitz.github.io/mental-health-trials-pipeline/pipeline-run-dataflow.html)
+[![One pipeline run](docs/images/diagrams/pipeline-run-dataflow.svg)](https://mgoldenitz.github.io/mental-health-trials-pipeline/pipeline-run-dataflow.html)
 
 ### Database tables
 
 The PostgreSQL tables, their columns and keys.
 
-[![Database tables](images/diagrams/database-erd.svg)](https://mgoldenitz.github.io/mental-health-trials-pipeline/database-erd.html)
+[![Database tables](docs/images/diagrams/database-erd.svg)](https://mgoldenitz.github.io/mental-health-trials-pipeline/database-erd.html)
 
 ### Condition grouping rules
 
 The rules in `src/pipeline/rules.py`, in the order they apply.
 
-<a href="https://mgoldenitz.github.io/mental-health-trials-pipeline/condition-rules-tree.html"><img src="images/diagrams/condition-rules-tree.svg" alt="Condition grouping rules" width="420"></a>
+<a href="https://mgoldenitz.github.io/mental-health-trials-pipeline/condition-rules-tree.html"><img src="docs/images/diagrams/condition-rules-tree.svg" alt="Condition grouping rules" width="420"></a>
 
 ### Trial status lifecycle
 
 Registry statuses and the outcome group each one gets.
 
-[![Trial status lifecycle](images/diagrams/trial-status-lifecycle.svg)](https://mgoldenitz.github.io/mental-health-trials-pipeline/trial-status-lifecycle.html)
+[![Trial status lifecycle](docs/images/diagrams/trial-status-lifecycle.svg)](https://mgoldenitz.github.io/mental-health-trials-pipeline/trial-status-lifecycle.html)
 
 
 ## Status
@@ -259,9 +259,9 @@ Registry statuses and the outcome group each one gets.
 - [x] Load into SQLite
 - [x] SQL analysis (13 queries in `sql/`, results in `results/`)
 - [x] Validate against ClinicalTrials.gov website searches
-- [x] Power BI dashboard (5 pages; `.pbix` and PDF in the repo)
-- [x] Live Power BI report on the weekly PostgreSQL refresh (`Goldenitz_Mental_Health_Trials_Live.pbix`)
-- [x] Machine learning: rule checking, termination prediction, title topics (`02_machine_learning.ipynb`)
+- [x] Power BI dashboard (5 pages; `.pbix` and PDF in `dashboard/`)
+- [x] Live Power BI report on the weekly PostgreSQL refresh (`dashboard/Goldenitz_Mental_Health_Trials_Live.pbix`)
+- [x] Machine learning: rule checking, termination prediction, title topics (`notebooks/02_machine_learning.ipynb`)
 - [x] Weekly refresh on AWS (Lambda, S3, EventBridge Scheduler)
 - [x] SQL on AWS: Parquet in S3, Glue Data Catalog, Athena (`athena/`); all 11 queries match `results/` in Athena (31 Oct 2026)
 - [x] v2 condition groups: ADHD, autism spectrum, personality disorders, gambling and gaming disorders, suicide or self-harm flag (deployed 2 Nov 2026)

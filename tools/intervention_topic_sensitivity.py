@@ -1,5 +1,5 @@
 """
-Sensitivity checks for the intervention-name topics (02_machine_learning.ipynb, part H4).
+Sensitivity checks for the intervention-name topics (notebooks/02_machine_learning.ipynb, part H4).
 
 The notebook fits one NMF model: 16 topics, seed 42, assignment threshold 0.02, words and
 two-word phrases with min_df=5. This script refits it with other settings and asks whether

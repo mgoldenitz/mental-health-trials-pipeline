@@ -1,6 +1,6 @@
 # Checks on the intervention-name topics
 
-Part H4 of `02_machine_learning.ipynb` fits one NMF model to intervention names: 16 topics, seed 42, a trial assigned to its strongest topic when that weight is at least 0.02. `tools/intervention_topic_sensitivity.py` refits it with other settings to see which trends depend on those choices. It uses the same 14,724 published trials (1,701 started in 2010 to 2012, 4,245 in 2023 to 2025) and changes nothing in the notebook, the app or the published results.
+Part H4 of `notebooks/02_machine_learning.ipynb` fits one NMF model to intervention names: 16 topics, seed 42, a trial assigned to its strongest topic when that weight is at least 0.02. `tools/intervention_topic_sensitivity.py` refits it with other settings to see which trends depend on those choices. It uses the same 14,724 published trials (1,701 started in 2010 to 2012, 4,245 in 2023 to 2025) and changes nothing in the notebook, the app or the published results.
 
 The runs: 12 and 20 topics; seeds 0 to 3; thresholds 0.01 and 0.05; single words only; and a minimum of 10 trials per word instead of 5. For each run and theme, a trial counts toward the theme when its assigned topic has the theme's anchor word among its ten top words. A keyword count on the raw intervention names, with no model, is the independent check. Output is in `results/ml/H_intervention_topic_sensitivity.csv` and `results/ml/H_intervention_topic_stability.csv`.
 
