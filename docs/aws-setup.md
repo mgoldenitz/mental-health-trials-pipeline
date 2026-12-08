@@ -197,7 +197,7 @@ The free tier covers 3 dashboards and 10 custom metrics, so this leaves 6 metric
 |---|---|
 | Schedule | Mondays 06:00 America/Toronto (`template.yaml`, `ScheduleExpression`) |
 | Function | Python 3.12, 1,536 MB memory, 15-minute timeout, no automatic retries |
-| Checks | downloaded count equals the API's total; trials in the 2010–2025 window may not drop more than 10% from the last snapshot (`MAX_DROP`) |
+| Checks | downloaded count equals the API's total; trials in the 2010 to 2025 window may not drop more than 10% from the last snapshot (`MAX_DROP`) |
 | Storage | S3, public access blocked; raw pages move to Standard-IA after 30 days |
 | Alerts | any function error emails `AlertEmail` |
 | Logs | CloudWatch, kept 90 days |

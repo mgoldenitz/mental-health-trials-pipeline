@@ -55,9 +55,9 @@ The keyword rules in the script are a copy of the CASE expression in `sql/05b_wh
 
 ## Results (run of 31 October 2026)
 
-All 1,213 reasons were labelled in about 30 seconds for USD 0.002, after two prompt revisions (PRs #10 and #11) that fixed errors found by reading the disagreements. The labels in `data/llm/` come from the final prompt.
+All 1,213 trials were labelled in about 30 seconds for USD 0.002, after two prompt revisions (PRs #10 and #11) that fixed errors found by reading the disagreements. The labels in `data/llm/` come from the final prompt.
 
-The model and the keyword rules give the same group for 850 of 1,213 trials (70.1%). The largest change is in "Other / unclear", which falls from 307 trials (25.3%) to 133 (11.0%). Of the 307 trials the keywords could not place, the model moved 44 to Logistics / drug supply, 33 to Study design change, 30 to Sponsor / business decision, 25 to Recruitment, 24 to Regulatory / ethics, 19 each to Efficacy / futility and Investigator / staff, and 9 to Funding. It left 97 as Other / unclear.
+The model and the keyword rules give the same group for 850 of 1,213 trials (70.1%). The largest change is in "Other / unclear", which falls from 307 trials (25.3%) to 133 (11.0%). Of the 307 trials the keywords could not place, the model moved 44 to Logistics / drug supply, 33 to Study design change, 30 to Sponsor / business decision, 25 to Recruitment, 24 to Regulatory / ethics, 19 each to Efficacy / futility and Investigator / staff, 9 to Funding, 5 to Safety and 2 to COVID-19. It left 97 as Other / unclear.
 
 Trials per group, model first and keyword rules in brackets:
 

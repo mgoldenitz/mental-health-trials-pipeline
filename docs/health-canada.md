@@ -1,6 +1,6 @@
 # Health Canada clinical trials
 
-A second Lambda function, `HealthCanadaFunction`, runs every Monday at 06:30 Toronto time, 30 minutes after the ClinicalTrials.gov refresh. It downloads Health Canada's Clinical Trials Database API, keeps the mental health trials and saves them to the same S3 bucket under `health-canada/`.
+A third Lambda function, `HealthCanadaFunction`, runs every Monday at 06:30 Toronto time, 30 minutes after the ClinicalTrials.gov refresh. It downloads Health Canada's Clinical Trials Database API, keeps the mental health trials and saves them to the same S3 bucket under `health-canada/`.
 
 ## Source
 

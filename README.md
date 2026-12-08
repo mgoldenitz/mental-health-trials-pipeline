@@ -24,7 +24,7 @@ Psychedelic trials surged after 2020. 80% of the 165 psychedelic and MDMA trials
 
 Canada ranks second. 1,020 trials (6.9%) include a Canadian site. In this registry, only the United States has more (6,442 trials, 43.8%). Canada has roughly 25 trials per million people, against about 19 in the US. Toronto's CAMH is a top-5 sponsor in four condition groups.
 
-Trial termination is hard to predict. Machine learning models predicted which trials would be terminated only modestly better than chance (ROC AUC 0.66). Topic modelling of trial titles showed virtual reality rising from 0.5% to 5.2% of trials. See the Machine learning section of `docs/methodology.md`.
+Trial termination is hard to predict. Machine learning models predicted which trials would be terminated only modestly better than chance (best ROC AUC 0.67). Topic modelling of trial titles showed virtual reality rising from 0.5% to 5.2% of trials. See the Machine learning section of `docs/methodology.md`.
 
 COVID-19 left a clear mark. In 2020, seven of eight condition groups started fewer trials. In 2021, all eight rose. Anxiety trials stepped up in 2021 and stayed higher. COVID-specific trials explain only a small part of that rise.
 
@@ -93,13 +93,13 @@ The tests need no network access and no raw download. They run in GitHub Actions
 
 ## Weekly refresh on AWS
 
-A weekly job on AWS downloads the same search again. The app then shows how the registry has changed since the 1 October 2026 download. The job uses Lambda, S3, EventBridge Scheduler, Athena, PostgreSQL on RDS and Amazon Bedrock. Details are in `docs/methodology.md` and `docs/aws-setup.md`.
+A weekly job on AWS downloads the same search again. The app then shows how the registry has changed since the 1 October 2026 download. The job uses Lambda, S3, EventBridge Scheduler, Athena and PostgreSQL on RDS. Details are in `docs/methodology.md` and `docs/aws-setup.md`.
 
 ## Limitations
 
 The download is one snapshot, taken on 1 October 2026. The registry changes daily.
 
-The condition groups come from keyword rules. A text classifier agreed with the rules on 98.5% of 7,531 distinct condition names. The 19,691 ungrouped condition rows are not analysed.
+The condition groups come from keyword rules. A text classifier agreed with the rules on 98.4% of 7,531 distinct condition names. The 19,691 ungrouped condition rows are not analysed.
 
 2,107 of the 14,724 analysed trials (14%) have Unknown status. Academic sponsors hold 1,889 of them, and industry holds 89 (`results/09_stop_rates_unknown_status.csv`). The published stop rates leave these trials out.
 
@@ -111,7 +111,7 @@ Termination is only weakly predictable from registration details. The best model
 
 ## Future work
 
-The live Streamlit app does not read the weekly AWS refresh yet. Its Latest refresh, Health Canada and new groups pages show "not connected yet" when no AWS secrets are set (`views/latest_refresh.py`, `views/health_canada.py`, `views/new_groups.py`). [NEED SPECIFIC: confirm whether the deployed app has AWS secrets.]
+The live Streamlit app does not read the weekly AWS refresh yet. Its Latest refresh, Health Canada and new groups pages show "not connected yet" when no AWS secrets are set (`views/latest_refresh.py`, `views/health_canada.py`, `views/new_groups.py`).
 
 Condition groups could use MeSH terms from the API (`conditionBrowseModule`) instead of keywords.
 

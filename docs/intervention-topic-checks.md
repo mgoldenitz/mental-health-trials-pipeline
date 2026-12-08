@@ -12,7 +12,7 @@ Coverage depends on the threshold. 52% of trials have no clear topic at 0.02, 46
 
 These trends held in every run and agree with the keyword count:
 
-- Virtual reality: 0.2% to 4.4% in every run (4.2% to 4.6% across thresholds). Keyword count 0.3% to 5.1%.
+- Virtual reality: 0.2% to 4.4% in most runs (0.4% at the start with 12 topics, and 4.2% to 4.6% at the end across thresholds). Keyword count 0.3% to 5.1%.
 - Music: 0.6% to 2.0%-2.2% in every run. Keyword count 0.6% to 2.3%.
 - Sham-controlled stimulation: 2.5%-4.8% to 5.8%-8.3%. Keyword count for "sham" 1.9% to 6.2%. The notebook labels this topic "sham, tdcs, active", but its top words also include rTMS and iTBS, so it tracks sham-controlled brain stimulation trials in general, not tDCS alone.
 - Ketamine: about flat (1.7% to 1.4% in the model, 1.6% to 1.7% by keyword). Ketamine trials grew in number, but not as a share of all trials.
@@ -27,4 +27,4 @@ These need care:
 
 ## What this means for reporting
 
-The virtual reality, music and sham-controlled stimulation increases and the flat ketamine share can be described as robust to these settings, with the topics still labelled exploratory. The app, internet CBT and mindfulness topics should not be quoted as sizes, and the internet CBT decline should not be quoted at all. The topic labels are still the top words chosen by the model; nobody has reviewed them against a set of hand-coded trials.
+The virtual reality, music and sham-controlled stimulation increases and the flat ketamine share held under these settings, with the topics still labelled exploratory. The app, internet CBT and mindfulness topics should not be quoted as sizes, and the internet CBT decline should not be quoted at all. The topic labels are still the top words chosen by the model; nobody has reviewed them against a set of hand-coded trials.

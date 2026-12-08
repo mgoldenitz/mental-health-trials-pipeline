@@ -42,7 +42,7 @@ Fixes found by a text classifier (`notebooks/02_machine_learning.ipynb`, part F)
 
 The fixes grew the analysis set from 14,713 to 14,724 trials. The headline results barely moved. Bipolar growth changed from 1.17 to 1.20 times. Tobacco and nicotine use stay out of scope, because the search did not target them.
 
-The following stay in Other. Generic labels such as "Mental Disorder" and "Mood Disorders" stay in Other. Co-occurring conditions such as pain, insomnia, stress and obesity stay in Other. Suicidal ideation is a separate yes or no flag in the weekly refresh (see `docs/v2-condition-groups.md`). Conditions outside the search scope stay in Other.
+The following stay in Other. Generic labels such as "Mental Disorder" and "Mood Disorders" stay in Other. Co-occurring conditions such as pain, insomnia, stress and obesity stay in Other. Suicide or self-harm is a separate yes or no flag in the weekly refresh (see `docs/v2-condition-groups.md`). Conditions outside the search scope stay in Other.
 
 A possible upgrade is to group by MeSH terms from the API (`conditionBrowseModule`) instead of keywords.
 
@@ -81,7 +81,7 @@ For PTSD in 2022, the pipeline counted 143 trials and the website counted 149. T
 
 For eating disorders in 2024, the pipeline counted 70 trials and the website counted 154. The check is described below.
 
-The eating disorder check downloaded the 154 trials from the website and compared the trial IDs. 87 of them are obesity, weight, diet and metabolic studies. The website's synonym expansion links these to "eating disorder". 67 of the 154 were not in the download, because the search used exact phrases. 20 were in the data but were correctly not grouped as eating disorders. The check also found three wordings that the rules missed: disordered eating, ARFID written out in full, and feeding disorder of infancy. After these were added, all 67 genuine eating disorder trials on the website were captured. The count of 70 includes 3 trials that the website search does not return.
+The eating disorder check downloaded the 154 trials from the website and compared the trial IDs. 67 of the 154 were matched. 67 were not in the download, because the search used exact phrases. Most of these are obesity, weight, diet and metabolic studies, which the website's synonym expansion links to "eating disorder". 20 were in the data but were correctly not grouped as eating disorders. The check also found three wordings that the rules missed: disordered eating, ARFID written out in full, and feeding disorder of infancy. After these were added, all 67 genuine eating disorder trials on the website were captured. The count of 70 includes 3 trials that the website search does not return.
 
 ## Method checks
 
@@ -109,7 +109,7 @@ US law requires results within one year of primary completion only for "applicab
 
 `notebooks/02_machine_learning.ipynb` applies scikit-learn to the clean tables. All three parts are exploratory. The notebook sets `SEED = 42` for every model, split, cross-validation and permutation step that uses randomness.
 
-Part F checks the grouping rules. A text classifier used TF-IDF word and character n-grams with logistic regression, and 5-fold cross-validation. It learned the rule-based groups from condition names alone. It agreed with the rules on 98.5% of 7,531 distinct names. Its 116 disagreements were deliberate exclusions (for example, dental anxiety), model errors (for example, "MDD" and "healthy eating"), and genuine rule gaps. The gaps were fixed in the pipeline (see Condition grouping above). The most important gap, a rule-order problem that affected 139 bipolar trials, came from one low-frequency disagreement.
+Part F checks the grouping rules. A text classifier used TF-IDF word and character n-grams with logistic regression, and 5-fold cross-validation. It learned the rule-based groups from condition names alone. On the first run it agreed with the rules on 98.5% of 7,531 distinct names. Its 116 disagreements were deliberate exclusions (for example, dental anxiety), model errors (for example, "MDD" and "healthy eating"), and genuine rule gaps. The gaps were fixed in the pipeline (see Condition grouping above). With the current rules it agrees on 98.4%, with 117 disagreements. The most important gap, a rule-order problem that affected 139 bipolar trials, came from one low-frequency disagreement.
 
 Part G predicts which trials were terminated. Logistic regression, gradient boosting and a neural network (MLP) were trained on registration details. These were phase, sponsor type, start year, condition groups, treatment types and countries. Preprocessing ran inside a pipeline (`ColumnTransformer`, `OneHotEncoder`, `SimpleImputer`). The split was 80/20 and stratified. The tuning used 5-fold cross-validation and balanced class weights. Only 8% of the 9,473 completed or terminated trials were terminated.
 
@@ -119,11 +119,11 @@ Termination is only weakly predictable from registration details, and all three 
 
 Leakage check: adding enrollment raised the ROC AUC to 0.81. For ended trials, enrollment is the actual number enrolled. The median was 17 for terminated trials and 71 for completed trials. It reveals the outcome rather than predicting it, so it is excluded.
 
-![Stopped-early models](docs/images/ml/stopped_early.png)
+![Stopped-early models](images/ml/stopped_early.png)
 
 Part H finds topics in trial titles. The method is non-negative matrix factorisation (NMF) on title text, with condition names removed. It found 16 treatment topics. Virtual reality grew fastest, from 0.5% of trials in 2010 to 2012 to 5.2% in 2023 to 2025. Pain and procedure-related studies grew from 2.3% to 4.9%. Guided self-help, online and mobile approaches grew from 3.0% to 5.0%. Drug-development wording (tolerability, pharmacokinetics, adjunctive) fell from 9.6% to 4.1%. Psychedelic trials are too few to form their own topic, so the keyword flag remains the better way to track them.
 
-![Title topics](docs/images/ml/title_topics.png)
+![Title topics](images/ml/title_topics.png)
 
 Part H4 applies the same method to intervention names. Virtual reality rose from 0.2% to 4.4% of trials. A sensitivity check (`tools/intervention_topic_sensitivity.py`, written up in [docs/intervention-topic-checks.md](intervention-topic-checks.md)) refit the model with other topic counts, seeds, thresholds and preprocessing. It compared the results with keyword counts. The rise in virtual reality, music and sham-controlled stimulation trials held in every run. The app, internet CBT and mindfulness topics did not hold, so their sizes are not reported.
 
@@ -131,7 +131,7 @@ The results tables are in `results/ml/`.
 
 ## Weekly refresh on AWS
 
-![AWS architecture](docs/architecture.svg)
+![AWS architecture](architecture.svg)
 
 Every number in the README comes from the 1 October 2026 download and stays fixed. A separate weekly job on AWS downloads the same search again. The app can then show how the registry has changed since then.
 
@@ -143,7 +143,7 @@ The `athena/` folder holds 11 of the queries in `sql/`, rewritten for Amazon Ath
 
 After each refresh, a second Lambda function (`src/pipeline/load_rds.py`) replaces the `trials`, `conditions`, `interventions` and `sites` tables in PostgreSQL. It also adds a `snapshot_counts` history, in one transaction. It runs inside the database's VPC, reads S3 through a gateway endpoint and signs in with an IAM token. Power BI connects as a read-only user from one home IP address.
 
-A third Lambda function runs every Monday at 06:30 Toronto time. It downloads Health Canada's Clinical Trials Database API and keeps the mental health trials. There were 257 of 9,757 on 1 November 2026. It uses the same condition rules. The tables go to S3, Athena and PostgreSQL, and the app's Canada tab shows them. Details are in `docs/health-canada.md`.
+A third Lambda function runs every Monday at 06:30 Toronto time. It downloads Health Canada's Clinical Trials Database API and keeps the mental health trials. On the 31 October 2026 download, 257 of 9,757 trials remained after the HC_EXCLUDE step. It uses the same condition rules. The tables go to S3, Athena and PostgreSQL, and the app's Canada tab shows them. Details are in `docs/health-canada.md`.
 
 `tools/classify_why_stopped.py` runs from a PC, not from the weekly job. It sends the free-text reasons that trials stopped to Amazon Nova Micro on Amazon Bedrock. The model sorts them into 11 categories, next to the keyword groups from `sql/05b_why_stopped_grouped.sql`. Details are in `docs/why-stopped-bedrock.md`.
 
@@ -159,16 +159,16 @@ The diagrams were made with [Archify](https://github.com/tt-a1i/archify). Click 
 
 One pipeline run shows the data flow from the download to the PostgreSQL load, with the Health Canada branch. Interactive version: https://mgoldenitz.github.io/mental-health-trials-pipeline/pipeline-run-dataflow.html
 
-![One pipeline run](docs/images/diagrams/pipeline-run-dataflow.svg)
+![One pipeline run](images/diagrams/pipeline-run-dataflow.svg)
 
 Database tables shows the PostgreSQL tables, their columns and keys. Interactive version: https://mgoldenitz.github.io/mental-health-trials-pipeline/database-erd.html
 
-![Database tables](docs/images/diagrams/database-erd.svg)
+![Database tables](images/diagrams/database-erd.svg)
 
 Condition grouping rules shows the rules in `src/pipeline/rules.py`, in the order they apply. Interactive version: https://mgoldenitz.github.io/mental-health-trials-pipeline/condition-rules-tree.html
 
-<a href="https://mgoldenitz.github.io/mental-health-trials-pipeline/condition-rules-tree.html"><img src="docs/images/diagrams/condition-rules-tree.svg" alt="Condition grouping rules" width="420"></a>
+<a href="https://mgoldenitz.github.io/mental-health-trials-pipeline/condition-rules-tree.html"><img src="images/diagrams/condition-rules-tree.svg" alt="Condition grouping rules" width="420"></a>
 
 Trial status lifecycle shows the registry statuses and the outcome group each one gets. Interactive version: https://mgoldenitz.github.io/mental-health-trials-pipeline/trial-status-lifecycle.html
 
-![Trial status lifecycle](docs/images/diagrams/trial-status-lifecycle.svg)
+![Trial status lifecycle](images/diagrams/trial-status-lifecycle.svg)
