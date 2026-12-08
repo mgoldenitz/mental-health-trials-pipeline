@@ -95,6 +95,10 @@ The tests need no network access and no raw download. They run in GitHub Actions
 
 A weekly job on AWS downloads the same search again. The app then shows how the registry has changed since the 1 October 2026 download. The job uses Lambda, S3, EventBridge Scheduler, Athena and PostgreSQL on RDS. Details are in `docs/methodology.md` and `docs/aws-setup.md`.
 
+![Architecture of the weekly refresh: EventBridge Scheduler runs two Lambda functions every Monday that download ClinicalTrials.gov and Health Canada into S3, a third Lambda loads each refresh into PostgreSQL on RDS for Power BI, Athena queries Parquet copies in S3, and the Streamlit app reads the latest counts](docs/architecture.svg)
+
+The diagram is [docs/architecture.svg](docs/architecture.svg). A PNG copy is in `docs/architecture.png`.
+
 ## Limitations
 
 The download is one snapshot, taken on 1 October 2026. The registry changes daily.
