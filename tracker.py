@@ -141,12 +141,12 @@ def by_last_value(df, x, y, group):
 
 
 def chart(where, fig, alt=None):
-    """Draw a Plotly figure in the editorial style: left-aligned serif title, hairlines on the
+    """Draw a Plotly figure in the editorial style: left-aligned IBM Plex Sans title, hairlines on the
     value axis only, thousands separators on counts, and a description for screen readers.
     Colours and body font come from the theme in .streamlit/config.toml."""
     hairline = "rgba(120, 110, 95, 0.18)"
     fig.update_layout(
-        title=dict(x=0, xanchor="left", font=dict(family="Newsreader, Georgia, serif", size=17)),
+        title=dict(x=0, xanchor="left", font=dict(family="'IBM Plex Sans', sans-serif", size=17)),
         legend=dict(title_text=fig.layout.legend.title.text or ""),
         margin=dict(t=56, r=28),   # room on the right so the last axis tick (100) is not clipped
         bargap=0.45,
@@ -368,7 +368,7 @@ def show_trial_details(nct_id):
     st.subheader(ident.get("briefTitle") or nct_id)
     verified = status.get("statusVerifiedDate")
     status_text = status.get("overallStatus", "Status not reported").replace("_", " ").title()
-    st.caption(f"{nct_id} · {status_text}" + (f" · Last verified {verified}" if verified else ""))
+    st.caption(f"`{nct_id}` · {status_text}" + (f" · Last verified {verified}" if verified else ""))
     st.link_button("View full record and contact details on ClinicalTrials.gov", f"{CTGOV}{nct_id}")
 
     st.markdown("**Summary**")
@@ -566,6 +566,8 @@ def filtered_view():
 def header():
     """Logo, kicker and title, shown on every page."""
     st.logo(LOGO_DARK if is_dark() else LOGO, size="large")
+    # Headline numbers in IBM Plex Mono, the theme's code font, so digits line up across metrics
+    st.html("<style>[data-testid='stMetricValue'] {font-family: 'IBM Plex Mono', monospace; font-weight: 500;}</style>")
     st.caption("CLINICAL TRIALS REGISTRY ANALYSIS · 2010–2025")
     st.title("Mental Health & Psychedelic Trial Tracker")
 
