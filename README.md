@@ -14,6 +14,8 @@ The analysis covers 14,724 interventional trials. These trials started 2010 to 2
 
 Research on more prevalent disorders grew faster than research on less prevalent mental illness. Comparing 2010 to 2012 with 2023 to 2025, anxiety trials grew 5.7 times (267 to 1,535). Eating disorders grew 3.6 times (56 to 201), substance use 3.5 times (84 to 296) and depression 2.5 times (789 to 1,955). Schizophrenia and bipolar disorder grew only 1.2 times (399 to 464, and 148 to 178). The counts are sums of the yearly counts in `results/01_trials_per_year_by_condition.csv`.
 
+All interventional trials on ClinicalTrials.gov grew 2.15 times over the same years. As a share of all trials, anxiety went from 0.63% to 1.67% (2.7 times) and depression from 1.85% to 2.13%. Schizophrenia went from 0.94% to 0.51% and bipolar disorder from 0.35% to 0.19%, so their share fell by almost half. See `results/11b_share_growth_by_period.csv` and `docs/images/share_of_all_trials.png`. The group counts come from the 1 October 2026 download. The totals come from the API on the day `tools/share_of_all_trials.py` runs.
+
 Non-drug treatments now dominate. Drug trials stayed roughly level (277 in 2010, 251 in 2025). Behavioural trials grew 3.4 times (203 to 691) and device trials 10 times (27 to 272). The growth came from brain stimulation (TMS, tDCS) and virtual reality. Drugs fell from 44% to 15% of treatment types.
 
 Universities and hospitals now sponsor nearly 9 in 10 trials. Industry trials halved from 2010 to 2015 (134 to 69), then recovered to 126 by 2025. Academic trials grew 3.5 times (366 to 1,269). Industry's share fell from 24% to 9%.
@@ -30,7 +32,7 @@ COVID-19 left a clear mark. In 2020, seven of eight condition groups started few
 
 Overlap: a trial can belong to several condition groups. Group counts overlap and must not be added together.
 
-Caveats: ClinicalTrials.gov is US-based, so many trials on other continents register elsewhere. Total registration grew over this period. Comparisons between groups are therefore more reliable than raw growth. The condition groups come from keyword rules written for this project. See `docs/methodology.md` for the rules and their validation.
+Caveats: ClinicalTrials.gov is US-based, so many trials on other continents register elsewhere. Total registration grew over this period (2.15 times), so the share figures above are more reliable than raw growth. The condition groups come from keyword rules written for this project. See `docs/methodology.md` for the rules and their validation.
 
 ## Dashboard
 

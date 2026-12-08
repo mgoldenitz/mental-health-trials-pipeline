@@ -1,0 +1,129 @@
+start_year,condition_group,trials,all_interventional,share_pct
+2010,Anxiety,80,13421,0.596
+2010,Bipolar disorder,59,13421,0.44
+2010,Depression,258,13421,1.922
+2010,Eating disorders,17,13421,0.127
+2010,OCD,11,13421,0.082
+2010,PTSD,71,13421,0.529
+2010,Schizophrenia & Psychosis,127,13421,0.946
+2010,Substance use,25,13421,0.186
+2011,Anxiety,85,14218,0.598
+2011,Bipolar disorder,46,14218,0.324
+2011,Depression,260,14218,1.829
+2011,Eating disorders,15,14218,0.106
+2011,OCD,20,14218,0.141
+2011,PTSD,62,14218,0.436
+2011,Schizophrenia & Psychosis,136,14218,0.957
+2011,Substance use,27,14218,0.19
+2012,Anxiety,102,15025,0.679
+2012,Bipolar disorder,43,15025,0.286
+2012,Depression,271,15025,1.804
+2012,Eating disorders,24,15025,0.16
+2012,OCD,20,15025,0.133
+2012,PTSD,86,15025,0.572
+2012,Schizophrenia & Psychosis,136,15025,0.905
+2012,Substance use,32,15025,0.213
+2013,Anxiety,99,15897,0.623
+2013,Bipolar disorder,50,15897,0.315
+2013,Depression,236,15897,1.485
+2013,Eating disorders,20,15897,0.126
+2013,OCD,19,15897,0.12
+2013,PTSD,74,15897,0.465
+2013,Schizophrenia & Psychosis,128,15897,0.805
+2013,Substance use,36,15897,0.226
+2014,Anxiety,141,17607,0.801
+2014,Bipolar disorder,61,17607,0.346
+2014,Depression,298,17607,1.693
+2014,Eating disorders,24,17607,0.136
+2014,OCD,29,17607,0.165
+2014,PTSD,69,17607,0.392
+2014,Schizophrenia & Psychosis,155,17607,0.88
+2014,Substance use,30,17607,0.17
+2015,Anxiety,163,18954,0.86
+2015,Bipolar disorder,43,18954,0.227
+2015,Depression,320,18954,1.688
+2015,Eating disorders,36,18954,0.19
+2015,OCD,23,18954,0.121
+2015,PTSD,78,18954,0.412
+2015,Schizophrenia & Psychosis,125,18954,0.659
+2015,Substance use,41,18954,0.216
+2016,Anxiety,168,20376,0.824
+2016,Bipolar disorder,42,20376,0.206
+2016,Depression,359,20376,1.762
+2016,Eating disorders,38,20376,0.186
+2016,OCD,25,20376,0.123
+2016,PTSD,96,20376,0.471
+2016,Schizophrenia & Psychosis,135,20376,0.663
+2016,Substance use,38,20376,0.186
+2017,Anxiety,200,21269,0.94
+2017,Bipolar disorder,53,21269,0.249
+2017,Depression,362,21269,1.702
+2017,Eating disorders,43,21269,0.202
+2017,OCD,23,21269,0.108
+2017,PTSD,89,21269,0.418
+2017,Schizophrenia & Psychosis,127,21269,0.597
+2017,Substance use,65,21269,0.306
+2018,Anxiety,239,22879,1.045
+2018,Bipolar disorder,49,22879,0.214
+2018,Depression,401,22879,1.753
+2018,Eating disorders,45,22879,0.197
+2018,OCD,21,22879,0.092
+2018,PTSD,85,22879,0.372
+2018,Schizophrenia & Psychosis,134,22879,0.586
+2018,Substance use,58,22879,0.254
+2019,Anxiety,258,23840,1.082
+2019,Bipolar disorder,49,23840,0.206
+2019,Depression,478,23840,2.005
+2019,Eating disorders,47,23840,0.197
+2019,OCD,31,23840,0.13
+2019,PTSD,121,23840,0.508
+2019,Schizophrenia & Psychosis,158,23840,0.663
+2019,Substance use,79,23840,0.331
+2020,Anxiety,263,23626,1.113
+2020,Bipolar disorder,38,23626,0.161
+2020,Depression,434,23626,1.837
+2020,Eating disorders,43,23626,0.182
+2020,OCD,21,23626,0.089
+2020,PTSD,118,23626,0.499
+2020,Schizophrenia & Psychosis,121,23626,0.512
+2020,Substance use,66,23626,0.279
+2021,Anxiety,415,28361,1.463
+2021,Bipolar disorder,50,28361,0.176
+2021,Depression,616,28361,2.172
+2021,Eating disorders,62,28361,0.219
+2021,OCD,33,28361,0.116
+2021,PTSD,142,28361,0.501
+2021,Schizophrenia & Psychosis,141,28361,0.497
+2021,Substance use,85,28361,0.3
+2022,Anxiety,392,28169,1.392
+2022,Bipolar disorder,67,28169,0.238
+2022,Depression,569,28169,2.02
+2022,Eating disorders,52,28169,0.185
+2022,OCD,39,28169,0.138
+2022,PTSD,143,28169,0.508
+2022,Schizophrenia & Psychosis,156,28169,0.554
+2022,Substance use,104,28169,0.369
+2023,Anxiety,477,29604,1.611
+2023,Bipolar disorder,53,29604,0.179
+2023,Depression,619,29604,2.091
+2023,Eating disorders,70,29604,0.236
+2023,OCD,27,29604,0.091
+2023,PTSD,134,29604,0.453
+2023,Schizophrenia & Psychosis,165,29604,0.557
+2023,Substance use,92,29604,0.311
+2024,Anxiety,540,30853,1.75
+2024,Bipolar disorder,66,30853,0.214
+2024,Depression,659,30853,2.136
+2024,Eating disorders,70,30853,0.227
+2024,OCD,42,30853,0.136
+2024,PTSD,156,30853,0.506
+2024,Schizophrenia & Psychosis,150,30853,0.486
+2024,Substance use,89,30853,0.288
+2025,Anxiety,518,31355,1.652
+2025,Bipolar disorder,59,31355,0.188
+2025,Depression,677,31355,2.159
+2025,Eating disorders,61,31355,0.195
+2025,OCD,36,31355,0.115
+2025,PTSD,159,31355,0.507
+2025,Schizophrenia & Psychosis,149,31355,0.475
+2025,Substance use,115,31355,0.367
