@@ -44,7 +44,7 @@ The fixes grew the analysis set from 14,713 to 14,724 trials. The headline resul
 
 The following stay in Other. Generic labels such as "Mental Disorder" and "Mood Disorders" stay in Other. Co-occurring conditions such as pain, insomnia, stress and obesity stay in Other. Suicide or self-harm is a separate yes or no flag in the weekly refresh (see `docs/v2-condition-groups.md`). Conditions outside the search scope stay in Other.
 
-A possible upgrade is to group by MeSH terms from the API (`conditionBrowseModule`) instead of keywords.
+`tools/mesh_comparison.py` groups each trial by its MeSH terms from the API (`conditionBrowseModule`, leaf terms only) and compares the result with the keyword rules. Agreement per group (both divided by either) is 84% to 95%. It is lowest for anxiety (84.0%) and substance use (83.8%). 644 analysed trials have no MeSH term. The registry also adds MeSH terms that the trial did not name, for example Anxiety Disorders on PTSD and major depression trials. Examples of each difference are in `results/12b_mesh_disagreements.csv`. The keyword rules stay as the published method.
 
 ## Treatment flag
 
@@ -92,6 +92,8 @@ The first check ends the window in 2024 (`sql/08_sensitivity_end_2024.sql`). Tri
 The second check covers trials with Unknown status (`sql/09_stop_rates_unknown_status.sql`). 2,107 analysed trials (14%) have Unknown status. ClinicalTrials.gov assigns this status when a record has not been verified for two years past its completion date. The published stop rates leave these trials out. They use only completed, terminated, withdrawn and suspended trials. That is 12.8% of 9,975 trials. If every Unknown trial counts as completed, the stop rate is a lower bound of 10.5%. If every one counts as stopped, the stop rate is an upper bound of 28.0%.
 
 Academic sponsors hold 1,889 of the 2,107 Unknown trials. Industry holds 89. The industry and academic comparison therefore depends on this choice. Under the published rule, industry stops more often (15.9% against 12.3%). The lower bound gives the same order (14.9% against 10.0%). The upper bound does not (21.2% against 29.0%). The headline rates use the published rule. The industry and academic gap is a finding about reported outcomes. Academic trials leave far more records unverified.
+
+Unknown status depends on where a trial runs (`tools/unknown_status_by_site.py`). 294 of 6,442 trials with a US site (4.6%) have Unknown status. 1,514 of 7,372 trials with sites outside the US only (20.5%) have it, and 299 of 910 trials with no site listed (32.9%). US law (FDAAA 801) requires some trials to keep their records current, and this is a likely cause. This analysis does not test that cause.
 
 ## Results reporting
 

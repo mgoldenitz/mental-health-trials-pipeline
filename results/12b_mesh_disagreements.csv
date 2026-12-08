@@ -1,0 +1,226 @@
+condition_group,side,nct_id,condition_names,mesh_terms
+Bipolar disorder,keyword_only,NCT00958633,Bipolar I Disorder,Depression
+Bipolar disorder,keyword_only,NCT01196286,Recent-Onset Psychosis; Schizophrenia; Schizoaffective Disorder; Bipolar Disorder With Psychotic Features; Major Depression With Psychotic Features; Psychotic Disorder Not Otherwise Specified (NOS),Schizophrenia; Psychotic Disorders
+Bipolar disorder,keyword_only,NCT01206517,Schizophrenia; Bipolar I Disorder,Schizophrenia
+Bipolar disorder,keyword_only,NCT01495156,Bipolar I Disorder,
+Bipolar disorder,keyword_only,NCT01570972,Schizophrenia; Schizoaffective Disorder; Bipolar Disorder With Psychotic Features; Major Depression With Psychotic Features; Psychotic Disorder Not Otherwise Specified (NOS),Schizophrenia; Psychotic Disorders
+Bipolar disorder,keyword_only,NCT01655030,Bipolar I Disorder; Current Episode Depressed,
+Bipolar disorder,keyword_only,NCT01828931,Type 2 Diabetes Mellitus; Schizophrenia; Schizoaffective Disorder; Schizophreniform Disorder; Bipolar I Disorder; Substance-induced Psychosis; Psychotic Disorders; Major Depressive Disorder,"Diabetes Mellitus, Type 2; Schizophrenia; Psychotic Disorders; Depressive Disorder, Major"
+Bipolar disorder,keyword_only,NCT01981811,Bipolar 1 Disorder; Schizophrenia; Mental Disorder; Nervous System Diseases,Schizophrenia; Mental Disorders; Nervous System Diseases; Treatment Adherence and Compliance
+Bipolar disorder,keyword_only,NCT02009371,Depressive Episodes of Bipolar Disorder,
+Bipolar disorder,keyword_only,NCT02121106,Schizophrenia; Bipolar Disorder With Psychosis,Schizophrenia
+Bipolar disorder,keyword_only,NCT02189057,Depression; Mood Disorder; Bipolar,Depression; Mood Disorders
+Bipolar disorder,keyword_only,NCT02446509,Bipolar Disorder Family Members,
+Bipolar disorder,keyword_only,NCT02642029,Schizophrenia; Schizoaffective Disorder; Bipolar Disorder I,Schizophrenia; Psychotic Disorders
+Bipolar disorder,keyword_only,NCT02722967,Schizophrenia; Major Depressive Disorder; Bipolar I Disorder,"Schizophrenia; Depressive Disorder, Major"
+Bipolar disorder,keyword_only,NCT02943213,Anti-Psychotic; Management of Manifestations of Psychotic Disorders; Treatment of Schizophrenia; Control Nausea and Vomiting; Relief of Restlessness and Apprehension Before Surgery; Acute Intermittent Porphyria; Adjunct in the Treatment of Tetanus; Control Manifestations of the Manic Type of Mani-depressive Illness; Relief of Intractable Hiccups,"Vomiting; Porphyria, Acute Intermittent"
+Bipolar disorder,mesh_only,NCT01416220,Major Depressive Disorder,"Depressive Disorder, Major; Depression; Bipolar Disorder"
+Bipolar disorder,mesh_only,NCT01492439,Psychosis,Psychotic Disorders; Mental Disorders; Schizophrenia; Bipolar Disorder
+Bipolar disorder,mesh_only,NCT01768000,Psychosis,Psychotic Disorders; Mental Disorders; Schizophrenia; Bipolar Disorder
+Bipolar disorder,mesh_only,NCT01983904,"Depressive Disorder, Treatment-Resistant","Depressive Disorder, Treatment-Resistant; Depressive Disorder, Major; Bipolar Disorder"
+Bipolar disorder,mesh_only,NCT02047968,Major Depression,"Depressive Disorder, Major; Sleep Deprivation; Bipolar Disorder; Depression; Depressive Disorder; Mood Disorders; Mental Disorders; Dyssomnias; Sleep Wake Disorders"
+Bipolar disorder,mesh_only,NCT02097563,Mood Disorders; Psychotic Disorders,Mood Disorders; Psychotic Disorders; Bipolar Disorder
+Bipolar disorder,mesh_only,NCT03290963,Treatment Resistant Depression,"Depressive Disorder, Treatment-Resistant; Depression; Bipolar Disorder"
+Bipolar disorder,mesh_only,NCT03818256,Antipsychotic-induced Weight Gain (AIWG),Obesity; Weight Gain; Mental Disorders; Schizophrenia; Bipolar Disorder
+Bipolar disorder,mesh_only,NCT03857581,Psychosis; Substance Use Disorders,"Psychotic Disorders; Substance-Related Disorders; Schizophrenia; Bipolar Disorder; Depressive Disorder, Major"
+Bipolar disorder,mesh_only,NCT03953417,Treatment Resistant Depression,"Depressive Disorder, Treatment-Resistant; Bipolar Disorder"
+Bipolar disorder,mesh_only,NCT04714528,Depression; Anxiety,"Depression; Anxiety Disorders; Stress Disorders, Post-Traumatic; Attention Deficit Disorder with Hyperactivity; Motor Activity; Bipolar Disorder"
+Bipolar disorder,mesh_only,NCT04984070,"PCOS (Polycystic Ovary Syndrome) of Bilateral Ovaries; Depression, Anxiety",Polycystic Ovary Syndrome; Depression; Anxiety Disorders; Bipolar Disorder
+Bipolar disorder,mesh_only,NCT05029466,Treatment Resistant Depression,"Depressive Disorder, Treatment-Resistant; Bipolar Disorder; Depressive Disorder, Major; Mood Disorders; Mental Disorders; Depression"
+Bipolar disorder,mesh_only,NCT05240352,Anhedonia,Anhedonia; Bipolar Disorder
+Bipolar disorder,mesh_only,NCT05324735,Resistant Major Depression,Bipolar Disorder
+Depression,keyword_only,NCT00970437,Chronic Major Depressive Disorder,
+Depression,keyword_only,NCT01099592,Acute Coronary Syndrome; Major Depressive Episode,Acute Coronary Syndrome
+Depression,keyword_only,NCT01109693,Unipolar Major Depressive Episode,
+Depression,keyword_only,NCT01123486,Pain; Ventilatory Depression,Pain; Respiratory Insufficiency
+Depression,keyword_only,NCT01126801,Menopausal Depression,
+Depression,keyword_only,NCT01153867,Chronic Major Depressive Disorder,
+Depression,keyword_only,NCT01170520,Adolescent Depression,
+Depression,keyword_only,NCT01182363,Maternal Depression,Premature Birth; Learning Disabilities
+Depression,keyword_only,NCT01190514,Depression - Major Depressive Disorder,
+Depression,keyword_only,NCT01196286,Recent-Onset Psychosis; Schizophrenia; Schizoaffective Disorder; Bipolar Disorder With Psychotic Features; Major Depression With Psychotic Features; Psychotic Disorder Not Otherwise Specified (NOS),Schizophrenia; Psychotic Disorders
+Depression,keyword_only,NCT01212848,Depressive Episode; Posttraumatic Stress Disorder; Traumatic Brain Injury,"Stress Disorders, Post-Traumatic; Brain Injuries, Traumatic; Suicidal Ideation"
+Depression,keyword_only,NCT01259427,Schizophrenia; Schizoaffective Disorder; Bipolar Disorder; Major Depression With Psychotic Features,Schizophrenia; Psychotic Disorders; Bipolar Disorder; Mental Disorders; Stereotyping; Mood Disorders
+Depression,keyword_only,NCT01284803,"Patients With Moderate Depression,; First or Second Episode",
+Depression,keyword_only,NCT01363310,Depression With Prominent Agitation,
+Depression,keyword_only,NCT01413854,Depression Suicidal,
+Depression,mesh_only,NCT00958633,Bipolar I Disorder,Depression
+Depression,mesh_only,NCT00979693,Anxiety; Stage IV Melanoma,Anxiety Disorders; Melanoma; Depression; Pain
+Depression,mesh_only,NCT01051440,Bipolar Depression,Bipolar Disorder; Depression
+Depression,mesh_only,NCT01117545,"Stress Disorders, Post-Traumatic","Stress Disorders, Post-Traumatic; Depression; Anxiety Disorders"
+Depression,mesh_only,NCT01126827,Bipolar Disorder,Bipolar Disorder; Mood Disorders; Depression; Mania
+Depression,mesh_only,NCT01196676,Bipolar Disorder,Bipolar Disorder; Depression
+Depression,mesh_only,NCT01207505,Bipolar I Disorder,Bipolar Disorder; Depression; Mania; Emotional Regulation
+Depression,mesh_only,NCT01243606,Anxiety Disorders; Mood Disorders,"Anxiety Disorders; Mood Disorders; Depression; Obsessive-Compulsive Disorder; Panic Disorder; Generalized Anxiety Disorder; Phobia, Social"
+Depression,mesh_only,NCT01362543,Posttraumatic Stress Disorder,"Stress Disorders, Post-Traumatic; Depression; Wounds and Injuries"
+Depression,mesh_only,NCT01396447,"Depression, Bipolar",Bipolar Disorder; Depression
+Depression,mesh_only,NCT01396486,Pediatric Bipolar Spectrum Disorders,Mania; Depression
+Depression,mesh_only,NCT01399450,Schizophrenia,Schizophrenia; Depression
+Depression,mesh_only,NCT01403662,Bipolar Disorder; Bipolar Depression; Bipolar I Depression; Bipolar II Depression,"Bipolar Disorder; Depression; Depressive Disorder, Major; cyclopia sequence"
+Depression,mesh_only,NCT01430455,Bipolar Disorder I or II,"Depression; Bipolar Disorder; Depressive Disorder, Major"
+Depression,mesh_only,NCT01504659,Bipolar Disorder,Bipolar Disorder; Depression
+Anxiety,keyword_only,NCT00884897,Social Cognition; Social Anxiety; Emotional Intelligence,Schizophrenia
+Anxiety,keyword_only,NCT01194765,Anxiety Sensitivity,
+Anxiety,keyword_only,NCT01201304,Anxiety Sensitivity,
+Anxiety,keyword_only,NCT01372670,"Anxiety in Those Patients With Anorexia Nervosa; Eating Disorder Not Otherwise Specified, BMI (<=18)",
+Anxiety,keyword_only,NCT01376596,Social Anxiety; Schizophrenia,Schizophrenia
+Anxiety,keyword_only,NCT01427894,Prematurity; Maternal Anxiety,Premature Birth
+Anxiety,keyword_only,NCT01496690,Schizophrenia; Anxiety-comorbidity to Schizophrenia,Schizophrenia
+Anxiety,keyword_only,NCT01813669,Childhood Depression; Childhood Anxiety; Pediatric Pain; Migraines; ADHD; Pediatric Stomach Pain; Musculoskeletal Pain,Migraine Disorders; Attention Deficit Disorder with Hyperactivity; Musculoskeletal Pain
+Anxiety,keyword_only,NCT01883739,Parental Anxiety; Children's Safety,
+Anxiety,keyword_only,NCT01966705,Severe Health Anxiety; Somatic Symptom Disorder; Illness Anxiety Disorder,
+Anxiety,keyword_only,NCT02008396,Social Anxiety in Autistic Adults,Autistic Disorder
+Anxiety,keyword_only,NCT02011438,Depression; Social Anxiety,Depression
+Anxiety,keyword_only,NCT02017262,Depression; Chronic Disease; Hispanic Americans,Depression; Chronic Disease
+Anxiety,keyword_only,NCT02045225,Social Anxiety; Substance Use,Substance-Related Disorders
+Anxiety,keyword_only,NCT02096900,Parental/Caregiver Anxiety; Child's Anxiety,
+Anxiety,mesh_only,NCT01015586,Alcohol Dependence; Bipolar Disorder; Depression; Mania; Psychosis,"Alcoholism; Bipolar Disorder; Depression; Mania; Psychotic Disorders; Behavior, Addictive; Cognitive Dysfunction; Anxiety Disorders; Mood Disorders"
+Anxiety,mesh_only,NCT01117545,"Stress Disorders, Post-Traumatic","Stress Disorders, Post-Traumatic; Depression; Anxiety Disorders"
+Anxiety,mesh_only,NCT01147913,Major Depression,"Depressive Disorder, Major; Depression; Anxiety Disorders; Dysthymic Disorder"
+Anxiety,mesh_only,NCT01169480,"Mental State, Reported as Depression, Anxiety or Stress",Anxiety Disorders; Depression
+Anxiety,mesh_only,NCT01178671,Posttraumatic Stress Disorder,"Stress Disorders, Post-Traumatic; Wounds and Injuries; Anxiety Disorders"
+Anxiety,mesh_only,NCT01187511,Alcohol Dependence,"Alcoholism; Behavior, Addictive; Anxiety Disorders"
+Anxiety,mesh_only,NCT01194076,Obsessive Compulsive Disorder,Obsessive-Compulsive Disorder; Anxiety Disorders
+Anxiety,mesh_only,NCT01199107,Post-Traumatic Stress Disorder,"Stress Disorders, Post-Traumatic; Anxiety Disorders; Motor Activity"
+Anxiety,mesh_only,NCT01221792,Post-Traumatic Stress Disorder,"Stress Disorders, Post-Traumatic; Anxiety Disorders; Wounds and Injuries; Parasomnias; Hypesthesia"
+Anxiety,mesh_only,NCT01310634,Depression,Depression; Anxiety Disorders
+Anxiety,mesh_only,NCT01342549,Alcohol Dependence,"Alcoholism; Brain Injuries, Traumatic; Anxiety Disorders"
+Anxiety,mesh_only,NCT01355523,Breast Cancer; Depression,Breast Neoplasms; Depression; Anxiety Disorders; Parasomnias
+Anxiety,mesh_only,NCT01507948,Posttraumatic Stress Disorder (PTSD),"Stress Disorders, Post-Traumatic; Anxiety Disorders; Emotional Regulation; Affective Symptoms"
+Anxiety,mesh_only,NCT01533610,"Stress Disorders, Post-Traumatic","Stress Disorders, Post-Traumatic; Anxiety Disorders"
+Anxiety,mesh_only,NCT01560728,Post-Traumatic Stress Disorder,"Stress Disorders, Post-Traumatic; Depressive Disorder, Major; Dysthymic Disorder; Generalized Anxiety Disorder; Phobia, Social; Panic Disorder"
+OCD,keyword_only,NCT01453439,Body Dysmorphic Disorder; Obsessive-Compulsive Spectrum Disorder; Anxiety Disorders; Somatoform Disorders,Body Dysmorphic Disorders; Anxiety Disorders; Somatoform Disorders
+OCD,keyword_only,NCT01986296,Medication-refractory Obsessive Compulsive Disorder (OCD),
+OCD,keyword_only,NCT02105064,Schizophrenia; Obsessive-Compulsive Symptoms,Schizophrenia
+OCD,keyword_only,NCT02500888,OCD; Quality of Life,
+OCD,keyword_only,NCT02511392,Obsessive Compulsive Disorders,Compulsive Personality Disorder
+OCD,keyword_only,NCT02573246,Anxiety; Depression; Personality Disorders; Trauma and Stress-related Disorders; Somatic Disorders; Obsessive Compulsive Disorders; Eating Disorders; Difficulties With Cognitive Emotion Regulation,Anxiety Disorders; Depression; Personality Disorders; Trauma and Stressor Related Disorders; Compulsive Personality Disorder; Feeding and Eating Disorders; Emotional Regulation
+OCD,keyword_only,NCT02797808,OCD,
+OCD,keyword_only,NCT03182101,Obsessive-Compulsive Disorder in Children,
+OCD,keyword_only,NCT03511534,OCD,
+OCD,keyword_only,NCT03595098,Obsessive-Compulsive Disorder in Children; Obsessive-Compulsive Disorder in Adolescence,
+OCD,keyword_only,NCT03754647,OCD,
+OCD,keyword_only,NCT03833531,Posttraumatic Stress Disorder (PTSD); Avoidant Personality Disorder; Dependent Personality Disorder; Obsessive Compulsive Personality Disorder,"Stress Disorders, Post-Traumatic; Personality Disorders; Dependent Personality Disorder; Compulsive Personality Disorder"
+OCD,keyword_only,NCT03926546,OCD,
+OCD,keyword_only,NCT04075890,OCD; Decision-Making; tDCS; fMRI,
+OCD,keyword_only,NCT04336228,Obsessive-Compulsive Disorder/High Compulsive Individuals; Healthy Individuals,
+OCD,mesh_only,NCT01243606,Anxiety Disorders; Mood Disorders,"Anxiety Disorders; Mood Disorders; Depression; Obsessive-Compulsive Disorder; Panic Disorder; Generalized Anxiety Disorder; Phobia, Social"
+OCD,mesh_only,NCT02205177,Anxiety,"Anxiety Disorders; Phobia, Social; Anxiety, Separation; Generalized Anxiety Disorder; Phobic Disorders; Agoraphobia; Obsessive-Compulsive Disorder"
+OCD,mesh_only,NCT02205203,Anxiety,"Anxiety Disorders; Phobia, Social; Anxiety, Separation; Generalized Anxiety Disorder; Phobic Disorders; Agoraphobia; Obsessive-Compulsive Disorder"
+OCD,mesh_only,NCT02998502,Anxiety; Panic Disorder,Anxiety Disorders; Panic Disorder; Obsessive-Compulsive Disorder
+OCD,mesh_only,NCT03916315,Anxiety Disorders,"Anxiety Disorders; Generalized Anxiety Disorder; Phobia, Social; Phobia, Specific; Obsessive-Compulsive Disorder; Stress Disorders, Post-Traumatic"
+OCD,mesh_only,NCT05189977,Post-traumatic Stress Disorder (PTSD),"Stress Disorders, Post-Traumatic; Depressive Disorder, Major; Generalized Anxiety Disorder; Panic Disorder; Phobia, Social; Obsessive-Compulsive Disorder; Mental Disorders"
+OCD,mesh_only,NCT06138782,Anorexia Nervosa,Anorexia Nervosa; Anorexia; Obsessive-Compulsive Disorder
+OCD,mesh_only,NCT07113665,Anorexia Nervosa (DSM-IV Revised Criteria),"Anorexia Nervosa; Obsessive-Compulsive Disorder; Depressive Disorder, Major"
+PTSD,keyword_only,NCT01459068,Depression; Anxiety; Posttraumatic Stress,Depression; Anxiety Disorders
+PTSD,keyword_only,NCT01674244,PTSD Symptoms,
+PTSD,keyword_only,NCT01752010,Chronic Pain; Depression; PTSD Symptoms; Sleep,Chronic Pain; Depression
+PTSD,keyword_only,NCT01754883,Combat Posttraumatic Stess Disorder; Mild Traumatic Brain Injury,Brain Concussion
+PTSD,keyword_only,NCT01943162,PTSD With a History of Mild to Moderate TBI,
+PTSD,keyword_only,NCT02170194,Subthreshold PTSD,
+PTSD,keyword_only,NCT02295995,Post-traumatic,Motor Activity
+PTSD,keyword_only,NCT02459340,Complex Posttraumatic Stress Disorder (cPTSD); Dissociative Disorder Not Otherwise Specified (DDNOS); Dissociative Identity Disorder (DID),Dissociative Identity Disorder
+PTSD,keyword_only,NCT02957123,"Organic Brain Syndrome, Nonpsychotic; Neurocognitive Disorders; Mental Disorder, Organic; Delirium, Dementia, Amnestic, Cognitive Disorders; Nonpsychotic Organic Brain Syndrome; Organic Mental Disorder; Encephalopathy, Post-Traumatic, Chronic; Encephalopathy, Ischemic; Brain Ischemia",Neurocognitive Disorders; Chronic Traumatic Encephalopathy; Brain Ischemia
+PTSD,keyword_only,NCT03141047,Symptoms of Post Traumatic Stress Disorder (PTSD),Sexual Trauma
+PTSD,keyword_only,NCT03525158,"Intrusive Memories of Trauma, Symptom of Post Traumatic Stress Disorder (Criterion B1)",
+PTSD,keyword_only,NCT03760601,"Intrusive Memories of Trauma, Symptom of Post Traumatic Stress Disorder (Criterion B1)",
+PTSD,keyword_only,NCT03822598,Mental Health Disorder; Post-Traumatic Stress Disorder in Adolescence; Depression; Social Anxiety,Mental Disorders; Depression
+PTSD,keyword_only,NCT03897855,Post-Traumatic Stress Disorder in Old Age,
+PTSD,keyword_only,NCT03942627,Depressive Symptoms; Anxiety; Post-traumatic Stress Symptoms,Depression; Anxiety Disorders
+PTSD,mesh_only,NCT01191333,Major Depressive Disorder,"Depressive Disorder, Major; Mood Disorders; Depression; Stress Disorders, Post-Traumatic; Depressive Disorder; Stress Disorders, Traumatic; Substance-Related Disorders; Psychological Well-Being"
+PTSD,mesh_only,NCT01216982,Mood Disorders; Depression; Combat Disorders; Stress Disorders,"Mood Disorders; Depression; Combat Disorders; Stress Disorders, Traumatic"
+PTSD,mesh_only,NCT01420848,Stress; Anxiety,"Anxiety Disorders; Stress Disorders, Traumatic"
+PTSD,mesh_only,NCT01636791,Anxiety Disorders; Major Depression; Stress Disorders; Primary Insomnia,"Anxiety Disorders; Depressive Disorder, Major; Stress Disorders, Traumatic; Sleep Initiation and Maintenance Disorders"
+PTSD,mesh_only,NCT01667809,Anxiety Disorders; Major Depression; Stress Disorders; Primary Insomnia,"Anxiety Disorders; Depressive Disorder, Major; Stress Disorders, Traumatic; Sleep Initiation and Maintenance Disorders"
+PTSD,mesh_only,NCT01667822,Anxiety Disorders; Major Depression; Stress Disorders; Primary Insomnia,"Anxiety Disorders; Depressive Disorder, Major; Stress Disorders, Traumatic; Sleep Initiation and Maintenance Disorders"
+PTSD,mesh_only,NCT01794559,Depressive Disorder,"Depressive Disorder; Depression; Stress Disorders, Post-Traumatic; Suicidal Ideation"
+PTSD,mesh_only,NCT01941862,Anxiety; Depression; Suicide,"Anxiety Disorders; Depression; Suicide; Stress Disorders, Post-Traumatic"
+PTSD,mesh_only,NCT01948895,Dysthymic Disorder,"Dysthymic Disorder; Anxiety Disorders; Generalized Anxiety Disorder; Phobia, Social; Stress Disorders, Post-Traumatic"
+PTSD,mesh_only,NCT03074669,Anxiety Disorder/Anxiety State,"Anxiety Disorders; Disease; Stress Disorders, Post-Traumatic; Generalized Anxiety Disorder"
+PTSD,mesh_only,NCT03213782,"Agitated; State, Acute Reaction to Stress; Anxiety","Psychomotor Agitation; Stress Disorders, Traumatic, Acute; Anxiety Disorders"
+PTSD,mesh_only,NCT03311529,Anxiety Disorders; Depressive Disorder; Stress Disorder,"Anxiety Disorders; Depressive Disorder; Stress Disorders, Traumatic"
+PTSD,mesh_only,NCT03758599,Anxiety,"Anxiety Disorders; Stress Disorders, Post-Traumatic"
+PTSD,mesh_only,NCT03916315,Anxiety Disorders,"Anxiety Disorders; Generalized Anxiety Disorder; Phobia, Social; Phobia, Specific; Obsessive-Compulsive Disorder; Stress Disorders, Post-Traumatic"
+PTSD,mesh_only,NCT04084795,Fibromyalgia; Psychological Trauma; Depressive Symptoms; Anxiety,"Fibromyalgia; Psychological Trauma; Depression; Anxiety Disorders; Stress Disorders, Post-Traumatic; Depressive Disorder, Major"
+Schizophrenia & Psychosis,keyword_only,NCT01077700,Cognitive Deficits in Schizophrenia,
+Schizophrenia & Psychosis,keyword_only,NCT01095562,Cognitive Deficits in Schizophrenia,
+Schizophrenia & Psychosis,keyword_only,NCT01157585,First Episode Psychosis,
+Schizophrenia & Psychosis,keyword_only,NCT01174004,Parkinson's Disease Psychosis,
+Schizophrenia & Psychosis,keyword_only,NCT01234298,Negative Symptoms of Schizophrenia,
+Schizophrenia & Psychosis,keyword_only,NCT01347619,Off-label Use of Atypical Antipsychotic Drugs,
+Schizophrenia & Psychosis,keyword_only,NCT01393613,Acute Schizophrenia,
+Schizophrenia & Psychosis,keyword_only,NCT01396421,Acute Schizophrenia,
+Schizophrenia & Psychosis,keyword_only,NCT01668797,Acute Schizophrenia,
+Schizophrenia & Psychosis,keyword_only,NCT01761383,Chronic Schizophrenia,
+Schizophrenia & Psychosis,keyword_only,NCT01765829,Psychosis Nos/Other,
+Schizophrenia & Psychosis,keyword_only,NCT01892189,Ketamine-Induced Brain Activity Changes; Psychotic-like Symptoms,
+Schizophrenia & Psychosis,keyword_only,NCT01911676,Cognitive Impairments Associated With Schizophrenia,
+Schizophrenia & Psychosis,keyword_only,NCT01948999,Treatment-refractory Schizophrenia,
+Schizophrenia & Psychosis,keyword_only,NCT02026947,Attenuated or Transient Psychosis,
+Schizophrenia & Psychosis,mesh_only,NCT00884897,Social Cognition; Social Anxiety; Emotional Intelligence,Schizophrenia
+Schizophrenia & Psychosis,mesh_only,NCT01510015,Cannabis Dependence; Psychostimulant Dependence,Marijuana Abuse; Psychotic Disorders
+Schizophrenia & Psychosis,mesh_only,NCT01598896,Cannabis Dependence; Marijuana Dependence,Marijuana Abuse; Schizophrenia
+Schizophrenia & Psychosis,mesh_only,NCT02013531,Major Depressive Disorder; Anxiety,"Depressive Disorder, Major; Anxiety Disorders; Schizophrenia; Mental Disorders; Psychotic Disorders"
+Schizophrenia & Psychosis,mesh_only,NCT02013609,MDD,"Schizophrenia; Depressive Disorder, Major; Anxiety Disorders; Mental Disorders; Psychotic Disorders"
+Schizophrenia & Psychosis,mesh_only,NCT02212613,Major Depressive Disorder and Irritability,"Depressive Disorder, Major; Mental Disorders; Affective Disorders, Psychotic"
+Schizophrenia & Psychosis,mesh_only,NCT02834182,"Bipolar Disorder, Schizophrenia",Bipolar Disorder; Schizophrenia
+Schizophrenia & Psychosis,mesh_only,NCT02918370,Bipolar Disorder; Alcoholism; Alcohol Abuse,Bipolar Disorder; Alcoholism; Psychotic Disorders
+Schizophrenia & Psychosis,mesh_only,NCT03383874,Mania (Neurotic),Mania; Bipolar Disorder; Psychotic Disorders
+Schizophrenia & Psychosis,mesh_only,NCT03387007,"Mental Health Issue (E.G., Depression, Psychosis, Personality Disorder, Substance Abuse)",Depression; Psychotic Disorders; Personality Disorders; Substance-Related Disorders; Psychological Well-Being
+Schizophrenia & Psychosis,mesh_only,NCT03407443,"Mental Health Issue (E.G., Depression, Psychosis, Personality Disorder, Substance Abuse); Help-Seeking Behavior",Depression; Psychotic Disorders; Personality Disorders; Substance-Related Disorders; Help-Seeking Behavior
+Schizophrenia & Psychosis,mesh_only,NCT03449394,Delusions; Depression,Delusions; Depression; Psychotic Disorders
+Schizophrenia & Psychosis,mesh_only,NCT03630471,"Mental Health Issue (E.G., Depression, Psychosis, Personality Disorder, Substance Abuse)",Depression; Psychotic Disorders; Personality Disorders; Substance-Related Disorders
+Schizophrenia & Psychosis,mesh_only,NCT03651674,"Schizophrenia, Bipolar Disorder",Schizophrenia; Bipolar Disorder
+Schizophrenia & Psychosis,mesh_only,NCT03665415,"Physical Activity; Mental Health Issue (E.G., Depression, Psychosis, Personality Disorder, Substance Abuse); Health Behavior; Developmental Disorder",Motor Activity; Depression; Psychotic Disorders; Personality Disorders; Substance-Related Disorders; Health Behavior; Developmental Disabilities
+Substance use,keyword_only,NCT01141608,Stimulant Abuse and Dependence,
+Substance use,keyword_only,NCT01175512,Food Addiction; How Opioid Tone Was Related to Self Reported; Drive to Eat Using a Measure of Food Addiction,Food Addiction; Obesity
+Substance use,keyword_only,NCT01372254,Cigarette Smoking; Drug Use,Cigarette Smoking; Consciousness Disorders
+Substance use,keyword_only,NCT01382433,Chronic Cannabis Users; Healthy Subjects,
+Substance use,keyword_only,NCT01625416,Posttraumatic Stress Disorder; Depression; Suicide; Traumatic Brain Injury; Alcohol Use; Drug Use,"Stress Disorders, Post-Traumatic; Depression; Suicide; Brain Injuries, Traumatic; Alcohol Drinking"
+Substance use,keyword_only,NCT01667159,Depression; Alcohol Use,Depression; Alcohol Drinking
+Substance use,keyword_only,NCT01813643,Methamphetamine Dependence,
+Substance use,keyword_only,NCT01813656,Methamphetamine Dependence,
+Substance use,keyword_only,NCT01822730,Methamphetamine Dependence,
+Substance use,keyword_only,NCT02244099,"Anxiety; Chronic Pain; Opioid Use, Unspecified",Anxiety Disorders; Chronic Pain
+Substance use,keyword_only,NCT02259530,Posttraumatic Stress Disorder; Khat Use Disorder,"Stress Disorders, Post-Traumatic"
+Substance use,keyword_only,NCT02274688,Post Traumatic Concerns; Post Traumatic Stress Disorder; Depression and Suicide Ideation; Alcohol and Drug Use,"Stress Disorders, Post-Traumatic; Depression"
+Substance use,keyword_only,NCT02425345,Myocardial Infarction; Stroke; Cardiovascular Mortality; Hip Fractures; Falls; Mortality; Venous Thromboembolic Event; Peripheral Artery Disease; Physical Function; Coronary Revascularization; Mobility and Independence; Clinical (Non-hip) Fractures; Sleep; Depressive Symptoms,"Myocardial Infarction; Stroke; Hip Fractures; Peripheral Arterial Disease; Fractures, Bone; Depression; Motor Activity; Cardiovascular Diseases"
+Substance use,keyword_only,NCT02568878,Depression; Anxiety; Methamphetamine Dependence,Depression; Anxiety Disorders
+Substance use,keyword_only,NCT02838290,"Burnout, Professional; Anxiety; Grief; Adaptation, Psychological; Eating Behavior; Alcohol Drinking; Drug Use","Burnout, Professional; Anxiety Disorders; Feeding Behavior; Alcohol Drinking; Burnout, Psychological"
+Substance use,mesh_only,NCT01031979,Post-Traumatic Stress Disorder,"Stress Disorders, Post-Traumatic; Substance-Related Disorders"
+Substance use,mesh_only,NCT01191333,Major Depressive Disorder,"Depressive Disorder, Major; Mood Disorders; Depression; Stress Disorders, Post-Traumatic; Depressive Disorder; Stress Disorders, Traumatic; Substance-Related Disorders; Psychological Well-Being"
+Substance use,mesh_only,NCT01211704,Bipolar Disorder,Bipolar Disorder; Alcoholism
+Substance use,mesh_only,NCT01292577,Schizophrenia; Schizoaffective Disorder,Schizophrenia; Psychotic Disorders; Marijuana Abuse
+Substance use,mesh_only,NCT01550913,"Perinatal Depression, Substance Use",Substance-Related Disorders
+Substance use,mesh_only,NCT01584466,Schizophrenia,Schizophrenia; Substance-Related Disorders
+Substance use,mesh_only,NCT01597856,"Attendance at Treatment; PTSD, Substance Use, and Attendance at Treatment","Stress Disorders, Post-Traumatic; Substance-Related Disorders"
+Substance use,mesh_only,NCT01732601,Depression; Suicide,"Depression; Suicide; Suicide, Attempted; Suicidal Ideation; Substance-Related Disorders"
+Substance use,mesh_only,NCT01853020,Cannabis; Psychotic Disorders,Marijuana Abuse; Psychotic Disorders
+Substance use,mesh_only,NCT01886716,Alcohol Drinking; Anxiety Disorders,"Alcohol Drinking; Anxiety Disorders; Alcoholism; Phobia, Social"
+Substance use,mesh_only,NCT01979796,Tobacco Smoking in Schizophrenic Patients,"Behavior, Addictive; Schizophrenia; Vaping"
+Substance use,mesh_only,NCT02407808,Cannabis; Psychotic Disorders,Marijuana Abuse; Psychotic Disorders
+Substance use,mesh_only,NCT02420418,Bipolar Disorder,Bipolar Disorder; Tobacco Use Disorder; Inflammation
+Substance use,mesh_only,NCT02453347,TBI; Anxiety; PTSD; Depression,"Anxiety Disorders; Stress Disorders, Post-Traumatic; Depression; Substance-Related Disorders"
+Substance use,mesh_only,NCT02759185,Posttraumatic Stress Disorder,"Stress Disorders, Post-Traumatic; Marijuana Abuse"
+Eating disorders,keyword_only,NCT01372670,"Anxiety in Those Patients With Anorexia Nervosa; Eating Disorder Not Otherwise Specified, BMI (<=18)",
+Eating disorders,keyword_only,NCT01535846,Other Eating Disorders,Behavior
+Eating disorders,keyword_only,NCT01801397,Low Bone Mass in Anorexia Nervosa Patients,
+Eating disorders,keyword_only,NCT01949649,Eating Disorder Prevention,
+Eating disorders,keyword_only,NCT02359123,Cancer Cachexia; Atypical Anorexia Nervosa,
+Eating disorders,keyword_only,NCT03040076,Eating Disorder Symptom; Emotional Maladjustment; Negative Thoughts,
+Eating disorders,keyword_only,NCT03450239,Anorexia Nervosa in Remission (Disorder); Compulsive Behavior,Compulsive Behavior
+Eating disorders,keyword_only,NCT03488966,"Obesity, Morbid; Eating Disorder Symptom","Obesity, Morbid; Obesity"
+Eating disorders,keyword_only,NCT03563755,Eating Disorders in Adolescence,
+Eating disorders,keyword_only,NCT03693911,High Risk for Eating Disorder; Eating Disorders in Adolescence; Acceptance Processes,Behavior
+Eating disorders,keyword_only,NCT04118972,Eating Disorder Symptom; Body Image Disturbance,
+Eating disorders,keyword_only,NCT04263155,Eating Disorders in Adolescence,
+Eating disorders,keyword_only,NCT04317755,Body Image; Eating Disorder Symptom,
+Eating disorders,keyword_only,NCT04479683,Early Onset Anorexia Nervosa,
+Eating disorders,keyword_only,NCT04517942,Body Image; Eating Disorder Symptom,
+Eating disorders,mesh_only,NCT01923896,Feeding Disorders; Specific Phobia,"Feeding and Eating Disorders; Phobia, Specific"
+Eating disorders,mesh_only,NCT03967418,Behavioral Addiction,Compulsive Sexual Behavior Disorder; Feeding and Eating Disorders
+Eating disorders,mesh_only,NCT04332029,Tobacco Use Disorder,Tobacco Use Disorder; Overweight; Obesity; Feeding and Eating Disorders
+Eating disorders,mesh_only,NCT04373343,Food Addiction,Food Addiction; Bulimia; Body Weight
+Eating disorders,mesh_only,NCT04626570,Obesity; Food Addiction,Obesity; Food Addiction; Binge-Eating Disorder; Mental Disorders; Metabolic Syndrome; Diabetes Mellitus; Dyslipidemias; Hypertension
+Eating disorders,mesh_only,NCT06090409,Food Neophobia; Food Preferences; Dietary Habits,Avoidant Restrictive Food Intake Disorder; Food Preferences; Feeding Behavior
+Eating disorders,mesh_only,NCT07050927,Feeding Difficulties; Feeding Problems; Food Neophobia,Avoidant Restrictive Food Intake Disorder

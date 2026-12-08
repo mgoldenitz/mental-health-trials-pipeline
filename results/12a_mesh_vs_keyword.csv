@@ -1,0 +1,9 @@
+condition_group,keyword_trials,mesh_trials,both,keyword_only,mesh_only,agreement_pct
+Bipolar disorder,828,789,773,55,16,91.6
+Depression,6817,6440,6312,505,128,90.9
+Anxiety,4140,4285,3846,294,439,84.0
+OCD,420,397,389,31,8,90.9
+PTSD,1683,1671,1631,52,40,94.7
+Schizophrenia & Psychosis,2243,2108,2085,158,23,92.0
+Substance use,982,913,864,118,49,83.8
+Eating disorders,667,632,625,42,7,92.7

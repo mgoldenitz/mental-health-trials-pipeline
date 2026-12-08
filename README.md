@@ -107,7 +107,11 @@ The download is one snapshot, taken on 1 October 2026. The registry changes dail
 
 The condition groups come from keyword rules. A text classifier agreed with the rules on 98.4% of 7,531 distinct condition names. The 19,691 ungrouped condition rows are not analysed.
 
+Grouping by the registry's MeSH terms gives 84% to 95% agreement with the keyword rules for each group (`results/12a_mesh_vs_keyword.csv`). 644 trials have no MeSH term. The registry also adds terms the trial did not name, for example Anxiety Disorders on PTSD trials.
+
 2,107 of the 14,724 analysed trials (14%) have Unknown status. Academic sponsors hold 1,889 of them, and industry holds 89 (`results/09_stop_rates_unknown_status.csv`). The published stop rates leave these trials out.
+
+Unknown status is much more common outside the US. 4.6% of trials with a US site have Unknown status. For trials with sites outside the US only, the figure is 20.5%. For trials with no site listed, it is 32.9% (`results/13_unknown_status_by_us_site.csv`). A likely cause is that US law requires some trials to update their records.
 
 Trials that started in 2025 may still be registered and updated, so their counts may be low. The window check that ends in 2024 keeps every conclusion (`sql/08_sensitivity_end_2024.sql`).
 
@@ -118,8 +122,6 @@ Termination is only weakly predictable from registration details. The best model
 ## Future work
 
 The live Streamlit app does not read the weekly AWS refresh yet. Its Latest refresh, Health Canada and new groups pages show "not connected yet" when no AWS secrets are set (`views/latest_refresh.py`, `views/health_canada.py`, `views/new_groups.py`).
-
-Condition groups could use MeSH terms from the API (`conditionBrowseModule`) instead of keywords.
 
 ## Project status
 

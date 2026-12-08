@@ -16,8 +16,9 @@ else:
                .groupby("condition_group").size().sort_values().reset_index(name="trials"))
     fig = px.bar(ca_cond, x="trials", y="condition_group", orientation="h",
                  labels={"trials": "Trials", "condition_group": ""},
-                 title="Trials in Canada, by Condition")
-    t.chart(c1, fig)
+                 title="Trials in Canada, by Condition<br><sup>A trial can be in more than one</sup>")
+    t.chart(c1, fig, alt="Bar chart: trials with a site in Canada, by condition group. "
+                         "A trial can be in more than one group.")
 
     top_countries = (sites[sites["nct_id"].isin(view["nct_id"])].drop_duplicates()
                      .groupby("country").size().nlargest(10).sort_values().reset_index(name="trials"))
