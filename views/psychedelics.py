@@ -31,8 +31,9 @@ else:
                 .groupby("condition_group").size().sort_values().reset_index(name="trials"))
     fig = px.bar(psy_cond, x="trials", y="condition_group", orientation="h",
                  labels={"trials": "Trials", "condition_group": ""},
-                 title="Conditions studied")
-    t.chart(c2, fig, alt="Bar chart of psychedelic and ketamine trials by condition group.")
+                 title="Conditions studied<br><sup>A trial can be in more than one</sup>")
+    t.chart(c2, fig, alt="Bar chart of psychedelic and ketamine trials by condition group. "
+                         "A trial can be in more than one group.")
 
     top = psy.groupby("sponsor_name").size().nlargest(10).sort_values().reset_index(name="trials")
     fig = px.bar(top, x="trials", y="sponsor_name", orientation="h",

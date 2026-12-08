@@ -38,7 +38,13 @@ echo "6. Each condition group as a share of all registered trials (needs interne
 echo "7. Time split, precision-recall and calibration for the stopped-early model (writes results/ml/G_time_split.csv)"
 "$PYTHON" tools/termination_model_checks.py
 
-echo "8. Lint and tests"
+echo "8. Condition groups from MeSH terms compared with the keyword rules (writes results/12a and 12b)"
+"$PYTHON" tools/mesh_comparison.py
+
+echo "9. Unknown status by US site (writes results/13_unknown_status_by_us_site.csv)"
+"$PYTHON" tools/unknown_status_by_site.py
+
+echo "10. Lint and tests"
 "$PYTHON" -m ruff check .
 "$PYTHON" -m pytest -q
 

@@ -22,8 +22,9 @@ if not view.empty:
                   category_orders={"condition_group": t.by_last_value(by_year, "start_year", "trials",
                                                                       "condition_group")},
                   labels={"start_year": "Year started", "trials": "Trials", "condition_group": "Condition"},
-                  title="Trials started each year, by Condition")
-    t.chart(c1, fig, alt="Line chart of trials started each year from 2010 to 2025, one line per condition group.")
+                  title="Trials started each year, by Condition<br><sup>A trial can be in more than one</sup>")
+    t.chart(c1, fig, alt="Line chart of trials started each year from 2010 to 2025, one line per condition group. "
+                         "A trial can be in more than one group.")
 
     treat = t.other_last(interventions[interventions["nct_id"].isin(ids)]
                          .drop_duplicates(["nct_id", "treatment_type"])
