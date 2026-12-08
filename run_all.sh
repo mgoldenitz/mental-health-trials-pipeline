@@ -32,7 +32,13 @@ echo "4. Results on the results reporting fields (writes results/10_results_repo
 echo "5. Sensitivity checks for the intervention-name topics (writes results/ml/)"
 "$PYTHON" tools/intervention_topic_sensitivity.py
 
-echo "6. Lint and tests"
+echo "6. Each condition group as a share of all registered trials (needs internet; writes results/11a and 11b)"
+"$PYTHON" tools/share_of_all_trials.py
+
+echo "7. Time split, precision-recall and calibration for the stopped-early model (writes results/ml/G_time_split.csv)"
+"$PYTHON" tools/termination_model_checks.py
+
+echo "8. Lint and tests"
 "$PYTHON" -m ruff check .
 "$PYTHON" -m pytest -q
 

@@ -119,6 +119,10 @@ Termination is only weakly predictable from registration details, and all three 
 
 Leakage check: adding enrollment raised the ROC AUC to 0.81. For ended trials, enrollment is the actual number enrolled. The median was 17 for terminated trials and 71 for completed trials. It reveals the outcome rather than predicting it, so it is excluded.
 
+Extra checks (`tools/termination_model_checks.py`, same features and best gradient boosting settings). A time split trained on trials that started in 2018 or earlier and tested on trials that started in 2019 or later (4,458 trials, 6.8% terminated). It gave a ROC AUC of 0.69 and an average precision of 0.13, against a baseline of 0.07. The model therefore holds on newer trials. Trials that started recently and have already ended are mostly short trials, so this test set is not a fair sample of all later trials. The calibration plot shows that the predicted probabilities are much too high: the mean prediction is 42% and the real rate is about 8%. This comes from the balanced class weights. Use the scores to rank trials, not as probabilities. Results are in `results/ml/G_time_split.csv`.
+
+![Precision-recall and calibration](images/ml/G_calibration_pr.png)
+
 ![Stopped-early models](images/ml/stopped_early.png)
 
 Part H finds topics in trial titles. The method is non-negative matrix factorisation (NMF) on title text, with condition names removed. It found 16 treatment topics. Virtual reality grew fastest, from 0.5% of trials in 2010 to 2012 to 5.2% in 2023 to 2025. Pain and procedure-related studies grew from 2.3% to 4.9%. Guided self-help, online and mobile approaches grew from 3.0% to 5.0%. Drug-development wording (tolerability, pharmacokinetics, adjunctive) fell from 9.6% to 4.1%. Psychedelic trials are too few to form their own topic, so the keyword flag remains the better way to track them.
