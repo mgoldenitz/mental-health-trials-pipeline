@@ -2,8 +2,9 @@ name: Keep Streamlit app awake
 
 on:
   schedule:
-    # Every 6 hours. Streamlit puts apps to sleep after 12 hours without visitors.
-    - cron: "17 */6 * * *"
+    # Every hour. Streamlit sleeps apps after 12 hours without visitors, and GitHub
+    # skips many scheduled runs (6-hourly runs left gaps of up to 29 hours).
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 jobs:
