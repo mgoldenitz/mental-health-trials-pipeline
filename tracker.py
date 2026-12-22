@@ -161,7 +161,9 @@ def chart(where, fig, alt=None):
     ink = "#ECE6DA" if is_dark() else "#1F1D1A"   # theme textColor
     fig.update_layout(
         title=dict(x=0, xanchor="left", font=dict(family="'IBM Plex Sans', sans-serif", size=17)),
-        legend=dict(title_text=fig.layout.legend.title.text or "", font=dict(size=14, color=ink)),
+        # Legend under the axis title, so it does not take width from half-width charts
+        legend=dict(title_text=fig.layout.legend.title.text or "", font=dict(size=14, color=ink),
+                    orientation="h", yanchor="top", y=-0.22, x=0),
         margin=dict(t=56, r=28),   # room on the right so the last axis tick (100) is not clipped
         bargap=0.45,
     )
@@ -170,6 +172,11 @@ def chart(where, fig, alt=None):
     axis_text = dict(tickfont=dict(size=14, color=label), title_font=dict(size=14, color=label), automargin=True)
     fig.update_xaxes(**axis_text)
     fig.update_yaxes(**axis_text)
+    # Plotly labels every second year by default; on bar charts label every bar's year (2013, 2015 too).
+    # Line charts keep the default, as every year does not fit on a half-width chart.
+    if (fig.layout.xaxis.title.text or "").startswith("Year") and all(t.type == "bar" for t in fig.data):
+        fig.update_xaxes(dtick=1)
+        fig.update_layout(legend_y=-0.3)   # the years stand upright, so move the legend down past them
     # Hairlines run along the value axis only: vertical for horizontal bars, horizontal otherwise
     horizontal = any(getattr(t, "orientation", None) == "h" for t in fig.data)
     value_axis, category_axis = (fig.update_xaxes, fig.update_yaxes) if horizontal else \
