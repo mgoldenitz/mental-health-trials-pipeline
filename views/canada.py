@@ -16,7 +16,7 @@ else:
                .groupby("condition_group").size().sort_values().reset_index(name="trials"))
     fig = px.bar(ca_cond, x="trials", y="condition_group", orientation="h",
                  labels={"trials": "Trials", "condition_group": ""},
-                 title="Trials in Canada, by Condition<br><sup>A trial can be in more than one</sup>")
+                 title="Trials in Canada, by condition<br><sup>A trial can be in more than one</sup>")
     t.chart(c1, fig, alt="Bar chart: trials with a site in Canada, by condition group. "
                          "A trial can be in more than one group.")
 
@@ -24,7 +24,7 @@ else:
                      .groupby("country").size().nlargest(10).sort_values().reset_index(name="trials"))
     fig = px.bar(top_countries, x="trials", y="country", orientation="h",
                  labels={"trials": "Trials", "country": ""},
-                 title="Top 10 Countries")
+                 title="Top 10 countries")
     t.chart(c2, fig, alt="Bar chart of the ten countries with the most trial sites among the filtered trials.")
 
     st.subheader("Recruiting in Canada now")

@@ -51,6 +51,9 @@ OUTCOME_LABELS = {
 }
 OUTCOME_ORDER = list(OUTCOME_LABELS.values())
 
+# Sponsor types in sentence case (the published files keep the pipeline's names)
+SPONSOR_LABELS = {"Universities & Hospitals": "Universities & hospitals", "US Federal": "US federal"}
+
 # Old group names that can still appear in S3 files written before the November 2026 rename
 RENAME = {"Schizophrenia & psychosis": "Schizophrenia & Psychosis"}
 
@@ -204,6 +207,7 @@ def enrich(trials, conditions, interventions, sites):
     trials["phase"] = trials["phase"].map(PHASE_LABELS).fillna("Not applicable")
     trials["status"] = trials["overall_status"].str.replace("_", " ").str.capitalize()
     trials["outcome"] = trials["outcome"].map(OUTCOME_LABELS).fillna(trials["outcome"])
+    trials["sponsor_type"] = trials["sponsor_type"].replace(SPONSOR_LABELS)
     trials["link"] = CTGOV + trials.index
     return trials.reset_index()
 
@@ -222,7 +226,7 @@ def load_data():
 @st.cache_data(show_spinner=False)
 def load_results():
     """Results-posting rates for completed trials (results/10_results_reporting.csv)."""
-    return pd.read_csv(RESULTS)
+    return pd.read_csv(RESULTS).replace({"sponsor_type": SPONSOR_LABELS})
 
 
 @st.cache_data(show_spinner=False)
@@ -375,7 +379,7 @@ def show_trial_details(nct_id):
 
     st.subheader(ident.get("briefTitle") or nct_id)
     verified = status.get("statusVerifiedDate")
-    status_text = status.get("overallStatus", "Status not reported").replace("_", " ").title()
+    status_text = status.get("overallStatus", "Status not reported").replace("_", " ").capitalize()
     st.caption(f"`{nct_id}` · {status_text}" + (f" · Last verified {verified}" if verified else ""))
     st.link_button("View full record and contact details on ClinicalTrials.gov", f"{CTGOV}{nct_id}")
 

@@ -18,8 +18,6 @@ else:
                 .drop_duplicates(["nct_id", "psychedelic_class"])
                 .merge(psy[["nct_id", "start_year"]], on="nct_id")
                 .groupby(["start_year", "psychedelic_class"]).size().reset_index(name="trials"))
-    psy_year["psychedelic_class"] = psy_year["psychedelic_class"].replace(
-        {"Ketamine / esketamine": "Ketamine / Esketamine"})
     fig = px.bar(psy_year, x="start_year", y="trials", color="psychedelic_class",
                  labels={"start_year": "Year started", "trials": "Trials", "psychedelic_class": ""},
                  title="Psychedelic & Ketamine trials started each year")
@@ -37,5 +35,5 @@ else:
 
     top = psy.groupby("sponsor_name").size().nlargest(10).sort_values().reset_index(name="trials")
     fig = px.bar(top, x="trials", y="sponsor_name", orientation="h",
-                 labels={"trials": "Trials", "sponsor_name": ""}, title="Top 10 Sponsors")
+                 labels={"trials": "Trials", "sponsor_name": ""}, title="Top 10 sponsors")
     t.chart(st, fig, alt="Bar chart of the ten sponsors with the most psychedelic and ketamine trials.")

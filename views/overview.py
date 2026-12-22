@@ -22,7 +22,7 @@ if not view.empty:
                   category_orders={"condition_group": t.by_last_value(by_year, "start_year", "trials",
                                                                       "condition_group")},
                   labels={"start_year": "Year started", "trials": "Trials", "condition_group": "Condition"},
-                  title="Trials started each year, by Condition<br><sup>A trial can be in more than one</sup>")
+                  title="Trials started each year, by condition<br><sup>A trial can be in more than one</sup>")
     t.chart(c1, fig, alt="Line chart of trials started each year from 2010 to 2025, one line per condition group. "
                          "A trial can be in more than one group.")
 
@@ -31,18 +31,18 @@ if not view.empty:
                          .groupby("treatment_type").size().reset_index(name="trials"), "treatment_type")
     fig = px.bar(treat, x="trials", y="treatment_type", orientation="h",
                  labels={"trials": "Trials", "treatment_type": ""},
-                 title="Trials by Treatment type<br><sup>A trial can test more than one</sup>")
+                 title="Trials by treatment type<br><sup>A trial can test more than one</sup>")
     t.chart(c2, fig, alt="Bar chart: trials by treatment type. A trial can test more than one.")
 
     c3, c4 = st.columns(2)
     spons = t.other_last(view.groupby("sponsor_type").size().reset_index(name="trials"), "sponsor_type")
     fig = px.bar(spons, x="trials", y="sponsor_type", orientation="h",
-                 labels={"trials": "Trials", "sponsor_type": ""}, title="Trials by Sponsor type")
+                 labels={"trials": "Trials", "sponsor_type": ""}, title="Trials by sponsor type")
     t.chart(c3, fig)
 
     outc = view.groupby("outcome").size().reset_index(name="trials")
     fig = px.bar(outc, x="trials", y="outcome", orientation="h", labels={"trials": "Trials", "outcome": ""},
-                 category_orders={"outcome": t.OUTCOME_ORDER}, title="Trial Outcomes")
+                 category_orders={"outcome": t.OUTCOME_ORDER}, title="Trial outcomes")
     t.chart(c4, fig)
 
 # Results posting uses fixed published figures, so it shows even when the filters match nothing
@@ -71,7 +71,7 @@ fig = px.bar(by_sponsor, x="pct_with_results", y="sponsor_type", orientation="h"
              hover_data={"completed_trials": ":,", "with_results": ":,"},
              labels={"pct_with_results": "Posted results (%)", "sponsor_type": "",
                      "completed_trials": "Completed trials", "with_results": "Posted results"},
-             title="Share of completed trials that posted results, by Sponsor type")
+             title="Share of completed trials that posted results, by sponsor type")
 fig.update_xaxes(range=[0, 100])
 t.chart(c5, fig)
 
