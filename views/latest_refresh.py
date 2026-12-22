@@ -48,8 +48,8 @@ else:
         for label, metric, category in [
                 ("Trials", "trials", "All"),
                 ("Psychedelic / MDMA", "trials_by_drug_class", "Psychedelic / MDMA"),
-                ("Ketamine / Esketamine", "trials_by_drug_class", "Ketamine / esketamine"),
-                ("Canadian site", "trials_with_canadian_site", "All")]:
+                ("Ketamine / esketamine", "trials_by_drug_class", "Ketamine / esketamine"),
+                ("In Canada", "trials_with_canadian_site", "All")]:
             now, then = one(latest, metric, category), one(baseline, metric, category)
             delta = now - then
             st.metric(label, f"{now:,}", f"{delta:+,} since publication" if delta else None,

@@ -43,7 +43,7 @@ else:
                           color_discrete_map=t.new_group_colours(),
                           category_orders={"group": t.by_last_value(yearly, "start_year", "trials", "group")},
                           labels={"start_year": "Year started", "trials": "Trials", "group": ""},
-                          title="Trials started each year, by New group")
+                          title="Trials started each year, by new group")
             t.chart(c1, fig, alt="Line chart of trials started each year in the four new condition groups.")
 
         flags = (latest[latest["metric"] == "v2_suicide_flag_by_condition"]
@@ -52,7 +52,7 @@ else:
         if len(flags):
             fig = px.bar(flags.sort_values("trials"), x="trials", y="group", orientation="h",
                          labels={"trials": "Trials", "group": ""},
-                         title="Trials flagged for suicide or self-harm, by Condition group")
+                         title="Trials flagged for suicide or self-harm, by condition group")
             t.chart(c2, fig)
 
         m1, m2 = st.columns(2)
