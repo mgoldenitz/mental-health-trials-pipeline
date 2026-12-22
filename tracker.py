@@ -157,12 +157,19 @@ def chart(where, fig, alt=None):
     value axis only, thousands separators on counts, and a description for screen readers.
     Colours and body font come from the theme in .streamlit/config.toml."""
     hairline = "rgba(120, 110, 95, 0.18)"
+    label = CAPTION_DARK if is_dark() else CAPTION
+    ink = "#ECE6DA" if is_dark() else "#1F1D1A"   # theme textColor
     fig.update_layout(
         title=dict(x=0, xanchor="left", font=dict(family="'IBM Plex Sans', sans-serif", size=17)),
-        legend=dict(title_text=fig.layout.legend.title.text or ""),
+        legend=dict(title_text=fig.layout.legend.title.text or "", font=dict(size=14, color=ink)),
         margin=dict(t=56, r=28),   # room on the right so the last axis tick (100) is not clipped
         bargap=0.45,
     )
+    # Streamlit's chart theme draws axis labels small and pale; use the caption grey at 14 px
+    # automargin widens the margin so long labels such as "Universities & hospitals" are not cut off
+    axis_text = dict(tickfont=dict(size=14, color=label), title_font=dict(size=14, color=label), automargin=True)
+    fig.update_xaxes(**axis_text)
+    fig.update_yaxes(**axis_text)
     # Hairlines run along the value axis only: vertical for horizontal bars, horizontal otherwise
     horizontal = any(getattr(t, "orientation", None) == "h" for t in fig.data)
     value_axis, category_axis = (fig.update_xaxes, fig.update_yaxes) if horizontal else \
@@ -174,7 +181,8 @@ def chart(where, fig, alt=None):
     if axis.tickformat is None:
         value_axis(tickformat=",d")
     # Labels inside bars: white on the dark light-mode accent, charcoal on the pale dark-mode accent
-    fig.update_traces(insidetextfont_color="#1C1A17" if is_dark() else "#FFFFFF", selector=dict(type="bar"))
+    fig.update_traces(insidetextfont_color="#1C1A17" if is_dark() else "#FFFFFF",
+                      outsidetextfont=dict(size=14, color=label), selector=dict(type="bar"))
     if alt is None:
         kind = "Line chart" if any(t.type == "scatter" for t in fig.data) else "Bar chart"
         alt = f"{kind}: {fig.layout.title.text}."
