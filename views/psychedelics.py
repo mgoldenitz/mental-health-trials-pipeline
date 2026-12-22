@@ -10,8 +10,8 @@ psy = view[view["psychedelic_class"].notna()]
 if psy.empty:
     st.info("No psychedelic & Ketamine trials match the current filters.")
 else:
-    st.write("Trials testing a classic psychedelic or MDMA, or ketamine / esketamine. "
-             "Classification comes from intervention names in the pipeline.")
+    st.write("Trials that test a classic psychedelic, MDMA, ketamine or esketamine. "
+             "We sort trials by the intervention names in each record.")
     c1, c2 = st.columns(2)
     psy_year = (interventions[interventions["nct_id"].isin(psy["nct_id"])]
                 .dropna(subset=["psychedelic_class"])

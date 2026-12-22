@@ -18,12 +18,11 @@ else:
     if new.empty:
         st.info("The latest weekly download does not include the new condition groups yet.")
     else:
-        st.markdown(f"**Updated weekly.** Latest download: {manifest['snapshot_date']}.")
-        st.caption("These four groups come from a second ClinicalTrials.gov search added in November 2026. "
-                   "They are not part of the published analysis of 1 October 2026, so the counts on the "
-                   "other pages do not include them, and these numbers change every Monday. Trials that "
-                   "began between 2010 and 2025. A trial can be in more than one group, including a "
-                   "published one.")
+        st.markdown(f"**Updated weekly.** Latest download: {t.long_date(manifest['snapshot_date'])}.")
+        st.caption("These four groups come from a second ClinicalTrials.gov search, added in November 2026. "
+                   "They count trials that started from 2010 to 2025. They are not in the published "
+                   "analysis of 1 October 2026, so the other pages do not include them. A trial can be "
+                   "in more than one group, and one of these groups can be a published group.")
 
         def one_new(metric, category="All"):
             row = latest[(latest["metric"] == metric) & (latest["category"] == category)]

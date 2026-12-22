@@ -53,11 +53,11 @@ def test_search(app):
     app.switch_page("views/find_trials.py").run()
     app.text_input(key="q").input("psilocybin").run()
     assert not app.exception
-    assert any("trials" in c.value and "Published snapshot" in c.value for c in app.caption)
+    assert any("trials" in c.value and "published download" in c.value for c in app.caption)
 
 
 def shown_count(at):
-    """The trial count in the Find trials caption, e.g. '**101 trials** · Published snapshot ...'."""
+    """The trial count in the Find trials caption, e.g. '**101 trials** from the published download ...'."""
     caption = next(c.value for c in at.caption if "Select a row" in c.value)
     return int(caption.split("**")[1].split()[0].replace(",", ""))
 

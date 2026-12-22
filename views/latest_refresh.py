@@ -40,8 +40,9 @@ elif refresh == "error":
 else:
     latest, manifest, history = refresh
     baseline = t.load_baseline()
-    st.caption(f"Latest download: {manifest['snapshot_date']} · Published baseline: 1 October 2026 · "
-               "Trials started 2010–2025")
+    st.caption(f"Trials that started from 2010 to 2025, from the download of "
+               f"{t.long_date(manifest['snapshot_date'])}. The published analysis uses the download "
+               "of 1 October 2026.")
 
     with st.grid(4, min_column_width=170, gap="small"):
         for label, metric, category in [
@@ -87,8 +88,8 @@ else:
     with st.expander("Refresh notes"):
         if len(later):
             later_counts = ", ".join(f"{r.category}: {r.value:,}" for r in later.itertuples())
-            st.caption(f"{later_counts} trials list a start after 2025. Many dates are estimates; "
-                       "these trials are outside the published analysis.")
+            st.caption(f"{later_counts} trials list a start date after 2025. These trials are not "
+                       "in the published analysis. Many of these dates are estimates.")
         st.caption("Four newer condition groups are on the New condition groups page.")
         if len(totals) < 4:
             st.caption("Weekly trend appears after four downloads.")
