@@ -24,6 +24,13 @@ LOGO_DARK = ROOT / "docs" / "images" / "branding" / "evidence-constellation-mark
 CTGOV = "https://clinicaltrials.gov/study/"
 REPO = "https://github.com/mgoldenitz/mental-health-trials-pipeline"
 
+
+def long_date(iso_date):
+    """'2026-12-21' -> '21 December 2026', the date style used in page text."""
+    d = pd.Timestamp(iso_date)
+    return f"{d.day} {d:%B %Y}"
+
+
 # Readable phase names, in the order trials move through them
 PHASE_LABELS = {
     "EARLY_PHASE1": "Early Phase 1",
@@ -497,7 +504,7 @@ def render_filters():
     if isinstance(weekly, tuple):
         sb.caption(
             f"Overview, psychedelic and Canada summary figures use the 1 October 2026 download. "
-            f"Find trials uses the {weekly[4]['snapshot_date']} weekly refresh, limited to the eight "
+            f"Find trials uses the {long_date(weekly[4]['snapshot_date'])} weekly refresh, limited to the eight "
             "published groups.")
     elif weekly == "error":
         sb.warning("Weekly trial data is unavailable; Find trials is showing the 1 October 2026 snapshot.")
@@ -584,7 +591,7 @@ def filter_summary(view):
                 st.badge(label, color="primary")
     else:
         st.caption("Search and explore mental health clinical trials registered on ClinicalTrials.gov. "
-                   "Use the filters in the sidebar; every chart and table on these pages updates with them.")
+                   "Use the filters in the sidebar. All charts and tables on these pages change with the filters.")
 
     if view.empty:
         st.warning("No published trials match these filters. Remove one, or clear them all.")

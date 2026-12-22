@@ -40,10 +40,10 @@ def results():
     weekly = t.weekly_search_data()
     if isinstance(weekly, tuple):
         search_trials, search_conditions, search_interventions, search_sites, manifest = weekly
-        result_note = f"Updated {manifest['snapshot_date']} · Eight published groups"
+        result_note = f"in the eight published groups, updated {t.long_date(manifest['snapshot_date'])}"
     else:
         search_trials, search_conditions, search_interventions, search_sites = t.load_data()
-        result_note = "Published snapshot · 1 October 2026 · Weekly data unavailable"
+        result_note = "from the published download of 1 October 2026. Weekly data is not available"
     search_view = t.apply_filters(search_trials, search_conditions, search_interventions, search_sites)
     table = search_view
     if query:
@@ -73,7 +73,7 @@ def results():
     nct_ids = result_table["nct_id"].tolist()
     # A new key whenever the rows change, so an old selection never points at the wrong trial
     result_key = f"trial_results_{hash(tuple(nct_ids))}"
-    st.caption(f"**{len(table):,} trials** · {result_note} · Select a row to see its current registry record")
+    st.caption(f"**{len(table):,} trials** {result_note}. Select a row to see its current registry record.")
     st.dataframe(
         result_table,
         column_config={

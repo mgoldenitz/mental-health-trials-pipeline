@@ -27,12 +27,12 @@ elif hc == "error":
 else:
     hc_counts, hc_manifest, hc_trials = hc
     st.caption(
-        f"Health Canada Clinical Trials Database, downloaded {hc_manifest['snapshot_date']}. "
+        f"Health Canada Clinical Trials Database, downloaded {t.long_date(hc_manifest['snapshot_date'])}. "
         "It lists drug and biologic trials authorized by Health Canada since April 2013, including "
         "trials not registered on ClinicalTrials.gov. A trial counts when any of its conditions "
         "falls in one of the eight mental health groups.")
-    st.caption("Health Canada trial counts overlap with the ‘In Canada’ ClinicalTrials.gov count on the "
-               "Explore pages; do not add the two counts together.")
+    st.caption("These counts overlap with the 'In Canada' ClinicalTrials.gov count on the other pages. "
+               "Do not add the two counts together.")
 
     def hc_metric(metric):
         out = hc_counts[hc_counts["metric"] == metric][["category", "value"]].copy()
