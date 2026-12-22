@@ -74,7 +74,8 @@ NEW_GROUP_COLOURS = {
     "Gambling & gaming disorders": "#009E73",
     "Personality disorders": "#6A3D9A",
 }
-US_SITE_COLOURS = {"With a US site": "#0072B2", "Without a US site": "#9DB9D3"}
+# Same orange as the single-colour bar charts (first chartCategoricalColors entry), plus a pale tint
+US_SITE_COLOURS = {"With a US site": "#9A4220", "Without a US site": "#E8C9B5"}
 
 # Brighter versions of the same hues for the dark theme, so every line stays readable on charcoal
 GROUP_COLOURS_DARK = {
@@ -93,7 +94,7 @@ NEW_GROUP_COLOURS_DARK = {
     "Gambling & gaming disorders": "#2BB58A",
     "Personality disorders": "#A98BD4",
 }
-US_SITE_COLOURS_DARK = {"With a US site": "#56B4E9", "Without a US site": "#4A6378"}
+US_SITE_COLOURS_DARK = {"With a US site": "#E39A72", "Without a US site": "#6B4433"}
 
 # Status pills in the Find trials table, using theme colour names so they suit light and dark mode
 STATUS_COLOURS = {

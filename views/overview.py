@@ -89,7 +89,7 @@ fig = px.bar(by_site, x="pct_with_results", y="sponsor_type", color="US site", o
              title="With and without a US site")
 fig.update_xaxes(range=[0, 100])
 fig.update_layout(legend_title_text="")
-# Outline the pale "without" bars in the strong blue so they stand out from the background
+# Outline the pale "without" bars in the strong orange so they stand out from the background
 fig.update_traces(marker_line_color=us_colours["With a US site"], marker_line_width=1.5)
 t.chart(c6, fig, alt="Grouped bar chart of the share of completed trials that posted results, "
                      "by sponsor type, for trials with and without a US site.")
