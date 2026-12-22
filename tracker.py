@@ -81,6 +81,7 @@ NEW_GROUP_COLOURS = {
     "Gambling & gaming disorders": "#009E73",
     "Personality disorders": "#6A3D9A",
 }
+CAPTION, CAPTION_DARK = "#57514A", "#BFB6A8"  # grey text on ivory and on charcoal
 # Same orange as the single-colour bar charts (first chartCategoricalColors entry), plus a pale tint
 US_SITE_COLOURS = {"With a US site": "#9A4220", "Without a US site": "#E8C9B5"}
 
@@ -576,6 +577,9 @@ def header():
     st.logo(LOGO_DARK if is_dark() else LOGO, size="large")
     # Headline numbers in IBM Plex Mono, the theme's code font, so digits line up across metrics
     st.html("<style>[data-testid='stMetricValue'] {font-family: 'IBM Plex Mono', monospace; font-weight: 500;}</style>")
+    # Streamlit fades captions to 60% opacity at a small size, which was hard to read; this gives about 7:1 contrast
+    st.html(f"<style>[data-testid='stCaptionContainer'] {{font-size: 0.95rem; opacity: 1; "
+            f"color: {CAPTION_DARK if is_dark() else CAPTION};}}</style>")
     st.caption("CLINICAL TRIALS REGISTRY ANALYSIS · 2010–2025")
     st.title("Mental Health & Psychedelic Trial Tracker")
 
