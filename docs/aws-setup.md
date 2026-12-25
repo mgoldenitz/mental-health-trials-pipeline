@@ -76,7 +76,7 @@ region = "us-east-2"
 bucket = "THE_BUCKET_NAME"
 ```
 
-3. Save. The app restarts and the Weekly updates tab shows the counts.
+3. Save. The app restarts and the pages in the Weekly updates menu show the weekly data.
 
 Never commit these keys to the repository.
 
