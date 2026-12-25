@@ -2,7 +2,7 @@
 
 Live app: [mh-trials-tracker.streamlit.app](https://mh-trials-tracker.streamlit.app). Search and filter the trials interactively there.
 
-A scheduled GitHub Actions workflow (`.github/workflows/keep-app-awake.yml`) opens the app every 6 hours. Streamlit Community Cloud would otherwise put it to sleep.
+A scheduled GitHub Actions workflow (`.github/workflows/keep-app-awake.yml`) is scheduled to open the app every hour. Streamlit Community Cloud would otherwise put it to sleep.
 
 How has mental health treatment research changed? This project analyses interventional clinical trials registered on ClinicalTrials.gov, 2010 to 2025.
 
@@ -118,10 +118,6 @@ Trials that started in 2025 may still be registered and updated, so their counts
 The results reporting figures are reporting rates, not compliance rates. US law covers only some trials (see `docs/methodology.md`).
 
 Termination is only weakly predictable from registration details. The best model reached a test ROC AUC of 0.67.
-
-## Future work
-
-The live Streamlit app does not read the weekly AWS refresh yet. Its Latest refresh, Health Canada and new groups pages show "not connected yet" when no AWS secrets are set (`views/latest_refresh.py`, `views/health_canada.py`, `views/new_groups.py`).
 
 ## Project status
 
